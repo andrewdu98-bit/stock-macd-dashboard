@@ -1,9 +1,9 @@
 {
   "symbol": "NVTS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-11-30T14:51:46.608Z",
+  "updatedAt": "2026-12-01T14:47:06.781Z",
   "start": "2021-10-20",
-  "end": "2026-11-30",
+  "end": "2026-12-01",
   "rows": [
     {
       "date": "2021-10-20",
@@ -10266,8 +10266,16 @@
       "open": 7.420000076293945,
       "high": 7.71999979019165,
       "low": 7.309999942779541,
-      "close": 7.679999828338623,
-      "volume": 1791257
+      "close": 7.460000038146973,
+      "volume": 15156000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 7.724999904632568,
+      "high": 7.920000076293945,
+      "low": 7.619999885559082,
+      "close": 7.889999866485596,
+      "volume": 1539483
     }
   ]
 }
