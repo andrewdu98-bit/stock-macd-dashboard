@@ -1,9 +1,9 @@
 {
   "symbol": "CVNA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-01T14:46:50.916Z",
+  "updatedAt": "2026-12-02T14:50:46.736Z",
   "start": "2017-04-28",
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "rows": [
     {
       "date": "2017-04-28",
@@ -19296,10 +19296,18 @@
     {
       "date": "2026-12-01",
       "open": 71,
-      "high": 72.33999633789062,
+      "high": 74.2300033569336,
       "low": 70.48999786376953,
-      "close": 72.23999786376953,
-      "volume": 401845
+      "close": 72.94000244140625,
+      "volume": 7149200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 72.8499984741211,
+      "high": 74.2750015258789,
+      "low": 72.80500030517578,
+      "close": 74.2750015258789,
+      "volume": 3070278
     }
   ]
 }

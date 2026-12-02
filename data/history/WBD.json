@@ -1,18 +1,10 @@
 {
   "symbol": "WBD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-01T14:47:17.914Z",
-  "start": "2016-12-02",
+  "updatedAt": "2026-12-02T14:51:16.526Z",
+  "start": "2016-12-05",
   "end": "2026-10-07",
   "rows": [
-    {
-      "date": "2016-12-02",
-      "open": 27.010000228881836,
-      "high": 27.520000457763672,
-      "low": 26.520000457763672,
-      "close": 26.600000381469727,
-      "volume": 2426400
-    },
     {
       "date": "2016-12-05",
       "open": 26.760000228881836,
