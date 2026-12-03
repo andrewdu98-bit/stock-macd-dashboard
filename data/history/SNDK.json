@@ -1,9 +1,9 @@
 {
   "symbol": "SNDK",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:51:10.488Z",
+  "updatedAt": "2026-12-03T14:47:16.202Z",
   "start": "2025-02-13",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2025-02-13",
@@ -3628,6 +3628,14 @@
       "low": 87.5199966430664,
       "close": 91.18499755859375,
       "volume": 20446503
+    },
+    {
+      "date": "2026-12-03",
+      "open": 93.76499938964844,
+      "high": 97.83000183105469,
+      "low": 93.75,
+      "close": 95.69000244140625,
+      "volume": 28670741
     }
   ]
 }

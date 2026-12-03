@@ -1,9 +1,9 @@
 {
   "symbol": "CINF",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:50:44.432Z",
+  "updatedAt": "2026-12-03T14:46:53.450Z",
   "start": "2016-12-05",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20072,10 +20072,18 @@
     {
       "date": "2026-12-02",
       "open": 188.5,
-      "high": 189.2899932861328,
+      "high": 190.27999877929688,
       "low": 188.5,
-      "close": 188.88499450683594,
-      "volume": 15997
+      "close": 189.39999389648438,
+      "volume": 441500
+    },
+    {
+      "date": "2026-12-03",
+      "open": 187.41000366210938,
+      "high": 187.57000732421875,
+      "low": 186.02000427246094,
+      "close": 186.25,
+      "volume": 15053
     }
   ]
 }

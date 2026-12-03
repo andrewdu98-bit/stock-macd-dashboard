@@ -1,9 +1,9 @@
 {
   "symbol": "TGT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:51:12.829Z",
+  "updatedAt": "2026-12-03T14:47:18.085Z",
   "start": "2016-12-05",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20080,10 +20080,18 @@
     {
       "date": "2026-12-02",
       "open": 169.27000427246094,
-      "high": 170.9600067138672,
+      "high": 176.5800018310547,
       "low": 168.38999938964844,
-      "close": 170.75,
-      "volume": 262071
+      "close": 176.25999450683594,
+      "volume": 5790400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 174.1199951171875,
+      "high": 176.6300048828125,
+      "low": 173.25,
+      "close": 176.0500030517578,
+      "volume": 228187
     }
   ]
 }

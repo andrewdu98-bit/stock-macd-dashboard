@@ -1,9 +1,9 @@
 {
   "symbol": "VTR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:51:16.251Z",
+  "updatedAt": "2026-12-03T14:47:21.062Z",
   "start": "2016-12-05",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-02",
       "open": 87.37999725341797,
-      "high": 87.9000015258789,
+      "high": 88.58999633789062,
       "low": 86.94000244140625,
-      "close": 87.9000015258789,
-      "volume": 70377
+      "close": 88.29000091552734,
+      "volume": 2447600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 87.5250015258789,
+      "high": 88.4000015258789,
+      "low": 87.5,
+      "close": 88.1449966430664,
+      "volume": 52326
     }
   ]
 }

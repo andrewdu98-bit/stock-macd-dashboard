@@ -1,9 +1,9 @@
 {
   "symbol": "MPC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:51:01.782Z",
+  "updatedAt": "2026-12-03T14:47:09.181Z",
   "start": "2016-12-05",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-02",
       "open": 376.6499938964844,
-      "high": 383.32000732421875,
+      "high": 386.6400146484375,
       "low": 374.8399963378906,
-      "close": 382.05499267578125,
-      "volume": 139656
+      "close": 378.739990234375,
+      "volume": 2177800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 373.5,
+      "high": 379.7659912109375,
+      "low": 373.5,
+      "close": 377.114990234375,
+      "volume": 107695
     }
   ]
 }

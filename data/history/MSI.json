@@ -1,9 +1,9 @@
 {
   "symbol": "MSI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:51:02.603Z",
+  "updatedAt": "2026-12-03T14:47:09.834Z",
   "start": "2016-12-05",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20072,10 +20072,18 @@
     {
       "date": "2026-12-02",
       "open": 549.1300048828125,
-      "high": 553.635009765625,
+      "high": 560.9000244140625,
       "low": 547.3499755859375,
-      "close": 552.6599731445312,
-      "volume": 42104
+      "close": 560.1199951171875,
+      "volume": 1121500
+    },
+    {
+      "date": "2026-12-03",
+      "open": 558.530029296875,
+      "high": 560,
+      "low": 555,
+      "close": 559.3250122070312,
+      "volume": 28579
     }
   ]
 }

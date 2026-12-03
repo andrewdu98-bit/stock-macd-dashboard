@@ -1,9 +1,9 @@
 {
   "symbol": "ACN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:50:37.025Z",
+  "updatedAt": "2026-12-03T14:46:47.266Z",
   "start": "2016-12-05",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-02",
       "open": 232,
-      "high": 233.89999389648438,
+      "high": 236.22000122070312,
       "low": 230,
-      "close": 230.11500549316406,
-      "volume": 192034
+      "close": 235.42999267578125,
+      "volume": 3181400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 231.80999755859375,
+      "high": 234.58999633789062,
+      "low": 230.4499969482422,
+      "close": 233.6699981689453,
+      "volume": 234748
     }
   ]
 }

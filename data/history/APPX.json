@@ -1,9 +1,9 @@
 {
   "symbol": "APPX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-02T14:51:18.632Z",
+  "updatedAt": "2026-12-03T14:47:23.076Z",
   "start": "2025-04-25",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "rows": [
     {
       "date": "2025-04-25",
@@ -3233,9 +3233,17 @@
       "date": "2026-12-02",
       "open": 20.299999237060547,
       "high": 20.520000457763672,
-      "low": 19.100099563598633,
-      "close": 20,
-      "volume": 67078
+      "low": 19.100000381469727,
+      "close": 19.610000610351562,
+      "volume": 292600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 18.75,
+      "high": 19.010000228881836,
+      "low": 18.139999389648438,
+      "close": 18.310100555419922,
+      "volume": 69768
     }
   ]
 }
