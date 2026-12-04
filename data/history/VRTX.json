@@ -1,9 +1,9 @@
 {
   "symbol": "VRTX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:20.948Z",
+  "updatedAt": "2026-12-04T14:47:00.595Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20103,11 +20103,19 @@
     },
     {
       "date": "2026-12-03",
-      "open": 535.8300170898438,
+      "open": 536.6300048828125,
       "high": 538.280029296875,
-      "low": 533.3599853515625,
-      "close": 536.75,
-      "volume": 37763
+      "low": 526.1199951171875,
+      "close": 532.75,
+      "volume": 1050100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 539,
+      "high": 543.530029296875,
+      "low": 536.7050170898438,
+      "close": 540.1799926757812,
+      "volume": 51292
     }
   ]
 }

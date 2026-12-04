@@ -1,9 +1,9 @@
 {
   "symbol": "EQIX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:46:58.761Z",
+  "updatedAt": "2026-12-04T14:46:39.709Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20104,10 +20104,18 @@
     {
       "date": "2026-12-03",
       "open": 1010,
-      "high": 1017.6450805664062,
+      "high": 1025.6800537109375,
       "low": 1000.52001953125,
-      "close": 1017.64501953125,
-      "volume": 214986
+      "close": 1016.8400268554688,
+      "volume": 726500
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1010.7100219726562,
+      "high": 1011.75,
+      "low": 1003.97998046875,
+      "close": 1008.885009765625,
+      "volume": 9408
     }
   ]
 }

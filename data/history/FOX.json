@@ -1,9 +1,9 @@
 {
   "symbol": "FOX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:00.794Z",
+  "updatedAt": "2026-12-04T14:46:41.561Z",
   "start": "2019-03-13",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2019-03-13",
@@ -15530,8 +15530,16 @@
       "open": 60.63999938964844,
       "high": 60.63999938964844,
       "low": 59.33000183105469,
-      "close": 59.36000061035156,
-      "volume": 25650
+      "close": 60.13999938964844,
+      "volume": 1201400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 60.89500045776367,
+      "high": 62.18000030517578,
+      "low": 60.47999954223633,
+      "close": 61.869998931884766,
+      "volume": 23190
     }
   ]
 }

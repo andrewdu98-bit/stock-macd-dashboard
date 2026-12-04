@@ -1,9 +1,9 @@
 {
   "symbol": "TDG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:17.651Z",
+  "updatedAt": "2026-12-04T14:46:57.516Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20080,10 +20080,18 @@
     {
       "date": "2026-12-03",
       "open": 1200,
-      "high": 1206.779052734375,
+      "high": 1221.6700439453125,
       "low": 1198.300048828125,
-      "close": 1204.7900390625,
-      "volume": 4434
+      "close": 1219.1199951171875,
+      "volume": 174400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1228.6800537109375,
+      "high": 1231.73583984375,
+      "low": 1222.8349609375,
+      "close": 1229.6300048828125,
+      "volume": 7383
     }
   ]
 }

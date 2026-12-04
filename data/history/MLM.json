@@ -1,9 +1,9 @@
 {
   "symbol": "MLM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:08.863Z",
+  "updatedAt": "2026-12-04T14:46:48.944Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20088,10 +20088,18 @@
     {
       "date": "2026-12-03",
       "open": 538.739990234375,
-      "high": 545.8800048828125,
-      "low": 537.7451782226562,
-      "close": 545.4099731445312,
-      "volume": 16744
+      "high": 562.4199829101562,
+      "low": 537.75,
+      "close": 561.1400146484375,
+      "volume": 1059900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 565.9199829101562,
+      "high": 569.125,
+      "low": 562.1400146484375,
+      "close": 568.25,
+      "volume": 54588
     }
   ]
 }

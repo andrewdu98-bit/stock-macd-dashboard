@@ -1,9 +1,9 @@
 {
   "symbol": "RMD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:15.101Z",
+  "updatedAt": "2026-12-04T14:46:55.052Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20104,10 +20104,18 @@
     {
       "date": "2026-12-03",
       "open": 233.0800018310547,
-      "high": 235,
-      "low": 231,
-      "close": 233.9149932861328,
-      "volume": 31695
+      "high": 236.0399932861328,
+      "low": 230.1699981689453,
+      "close": 235,
+      "volume": 832100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 237.1199951171875,
+      "high": 243.3300018310547,
+      "low": 236.3800048828125,
+      "close": 242.64999389648438,
+      "volume": 63595
     }
   ]
 }

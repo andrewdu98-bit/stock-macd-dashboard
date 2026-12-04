@@ -1,9 +1,9 @@
 {
   "symbol": "NRG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:10.950Z",
+  "updatedAt": "2026-12-04T14:46:51.056Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20088,10 +20088,18 @@
     {
       "date": "2026-12-03",
       "open": 102.27999877929688,
-      "high": 103.07499694824219,
+      "high": 105.91000366210938,
       "low": 102.18000030517578,
-      "close": 102.66999816894531,
-      "volume": 126029
+      "close": 102.9000015258789,
+      "volume": 4355100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 99,
+      "high": 99.9000015258789,
+      "low": 98,
+      "close": 98.77999877929688,
+      "volume": 1271912
     }
   ]
 }

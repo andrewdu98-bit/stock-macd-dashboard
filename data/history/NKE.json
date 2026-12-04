@@ -1,9 +1,9 @@
 {
   "symbol": "NKE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:10.719Z",
+  "updatedAt": "2026-12-04T14:46:50.801Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20104,10 +20104,18 @@
     {
       "date": "2026-12-03",
       "open": 34.75,
-      "high": 35,
+      "high": 36.18000030517578,
       "low": 34.59000015258789,
-      "close": 34.95000076293945,
-      "volume": 1257250
+      "close": 36.06999969482422,
+      "volume": 22478500
+    },
+    {
+      "date": "2026-12-04",
+      "open": 35.880001068115234,
+      "high": 36.29999923706055,
+      "low": 35.86000061035156,
+      "close": 36.040000915527344,
+      "volume": 1397278
     }
   ]
 }

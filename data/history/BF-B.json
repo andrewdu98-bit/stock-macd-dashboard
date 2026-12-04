@@ -1,9 +1,9 @@
 {
   "symbol": "BF-B",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:46:50.957Z",
+  "updatedAt": "2026-12-04T14:46:33.004Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20080,10 +20080,18 @@
     {
       "date": "2026-12-03",
       "open": 28.190000534057617,
-      "high": 28.600000381469727,
+      "high": 29.790000915527344,
       "low": 27.6299991607666,
-      "close": 27.959999084472656,
-      "volume": 907956
+      "close": 29.610000610351562,
+      "volume": 5322600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 30,
+      "high": 30.54520034790039,
+      "low": 30,
+      "close": 30.440000534057617,
+      "volume": 128012
     }
   ]
 }

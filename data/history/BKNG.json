@@ -1,9 +1,9 @@
 {
   "symbol": "BKNG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:46:51.202Z",
+  "updatedAt": "2026-12-04T14:46:33.230Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-03",
       "open": 147.75,
-      "high": 148.6199951171875,
+      "high": 148.89999389648438,
       "low": 146.88999938964844,
-      "close": 148.52499389648438,
-      "volume": 419948
+      "close": 147.9199981689453,
+      "volume": 5351200
+    },
+    {
+      "date": "2026-12-04",
+      "open": 149,
+      "high": 149.99000549316406,
+      "low": 148.18499755859375,
+      "close": 149,
+      "volume": 171078
     }
   ]
 }

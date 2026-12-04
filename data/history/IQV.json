@@ -1,9 +1,9 @@
 {
   "symbol": "IQV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-03T14:47:04.868Z",
+  "updatedAt": "2026-12-04T14:46:45.202Z",
   "start": "2016-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "rows": [
     {
       "date": "2016-12-05",
@@ -20106,8 +20106,16 @@
       "open": 259.1499938964844,
       "high": 264.6000061035156,
       "low": 258.55999755859375,
-      "close": 263.5249938964844,
-      "volume": 170092
+      "close": 260.7300109863281,
+      "volume": 1321700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 261.6000061035156,
+      "high": 264.7650146484375,
+      "low": 259.4309997558594,
+      "close": 262.6650085449219,
+      "volume": 26222
     }
   ]
 }
