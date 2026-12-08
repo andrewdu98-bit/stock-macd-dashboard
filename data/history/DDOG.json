@@ -1,9 +1,9 @@
 {
   "symbol": "DDOG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-07T14:46:36.602Z",
+  "updatedAt": "2026-12-08T14:46:34.424Z",
   "start": "2019-09-19",
-  "end": "2026-12-07",
+  "end": "2026-12-08",
   "rows": [
     {
       "date": "2019-09-19",
@@ -14513,9 +14513,17 @@
       "date": "2026-12-07",
       "open": 184,
       "high": 185,
-      "low": 179.39999389648438,
-      "close": 182.22999572753906,
-      "volume": 232048
+      "low": 173.99000549316406,
+      "close": 174.63999938964844,
+      "volume": 5285900
+    },
+    {
+      "date": "2026-12-08",
+      "open": 175.58999633789062,
+      "high": 183.53500366210938,
+      "low": 175.42999267578125,
+      "close": 183.49000549316406,
+      "volume": 170800
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "symbol": "PSKY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-07T14:46:54.942Z",
-  "start": "2016-12-08",
+  "updatedAt": "2026-12-08T14:46:51.292Z",
+  "start": "2016-12-09",
   "end": "2026-10-26",
   "rows": [
-    {
-      "date": "2016-12-08",
-      "open": 63.650001525878906,
-      "high": 63.900001525878906,
-      "low": 63.20000076293945,
-      "close": 63.58000183105469,
-      "volume": 4220800
-    },
     {
       "date": "2016-12-09",
       "open": 63.529998779296875,
