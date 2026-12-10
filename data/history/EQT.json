@@ -1,9 +1,9 @@
 {
   "symbol": "EQT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-09T14:51:55.118Z",
+  "updatedAt": "2026-12-10T14:46:38.064Z",
   "start": "2016-12-12",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20097,9 +20097,17 @@
       "date": "2026-12-09",
       "open": 50.79999923706055,
       "high": 52,
-      "low": 50.70000076293945,
-      "close": 51.939998626708984,
-      "volume": 874680
+      "low": 50.4900016784668,
+      "close": 51.11000061035156,
+      "volume": 7742800
+    },
+    {
+      "date": "2026-12-10",
+      "open": 51,
+      "high": 51.33610153198242,
+      "low": 50.83000183105469,
+      "close": 50.82500076293945,
+      "volume": 309543
     }
   ]
 }

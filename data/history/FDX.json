@@ -1,9 +1,9 @@
 {
   "symbol": "FDX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-09T14:51:56.403Z",
+  "updatedAt": "2026-12-10T14:46:39.210Z",
   "start": "2016-12-12",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20088,10 +20088,18 @@
     {
       "date": "2026-12-09",
       "open": 306.75,
-      "high": 309.9999084472656,
-      "low": 306.75,
-      "close": 309.6549987792969,
-      "volume": 41148
+      "high": 310,
+      "low": 302.54998779296875,
+      "close": 307.1600036621094,
+      "volume": 1439300
+    },
+    {
+      "date": "2026-12-10",
+      "open": 302.3699951171875,
+      "high": 303.80499267578125,
+      "low": 300.4200134277344,
+      "close": 301.6449890136719,
+      "volume": 40058
     }
   ]
 }

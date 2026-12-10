@@ -1,9 +1,9 @@
 {
   "symbol": "SNPS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-09T14:52:13.344Z",
+  "updatedAt": "2026-12-10T14:46:55.052Z",
   "start": "2016-12-12",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20091,15 +20091,23 @@
       "high": 420.8800048828125,
       "low": 399,
       "close": 419.80999755859375,
-      "volume": 2534000
+      "volume": 2545500
     },
     {
       "date": "2026-12-09",
-      "open": 450.9100036621094,
+      "open": 451,
       "high": 467.2699890136719,
-      "low": 437.25,
-      "close": 440,
-      "volume": 743816
+      "low": 437.239990234375,
+      "close": 457.3299865722656,
+      "volume": 4457200
+    },
+    {
+      "date": "2026-12-10",
+      "open": 454,
+      "high": 460.9898986816406,
+      "low": 444.3999938964844,
+      "close": 459.69000244140625,
+      "volume": 244187
     }
   ]
 }

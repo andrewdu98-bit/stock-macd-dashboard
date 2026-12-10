@@ -1,9 +1,9 @@
 {
   "symbol": "ANET",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-09T14:51:45.602Z",
+  "updatedAt": "2026-12-10T14:46:29.150Z",
   "start": "2016-12-12",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-09",
       "open": 192.3800048828125,
-      "high": 194.22959899902344,
+      "high": 196.41000366210938,
       "low": 191,
-      "close": 192.0050048828125,
-      "volume": 306354
+      "close": 195,
+      "volume": 5025000
+    },
+    {
+      "date": "2026-12-10",
+      "open": 193.25,
+      "high": 200.1999969482422,
+      "low": 192.35000610351562,
+      "close": 199.67999267578125,
+      "volume": 476658
     }
   ]
 }

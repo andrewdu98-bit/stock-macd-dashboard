@@ -1,9 +1,9 @@
 {
   "symbol": "FICO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-09T14:51:56.653Z",
+  "updatedAt": "2026-12-10T14:46:39.489Z",
   "start": "2016-12-12",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20072,10 +20072,18 @@
     {
       "date": "2026-12-09",
       "open": 651,
-      "high": 655.27001953125,
-      "low": 647.1500244140625,
-      "close": 651.6500244140625,
-      "volume": 5922
+      "high": 661.8800048828125,
+      "low": 637.6300048828125,
+      "close": 643.1699829101562,
+      "volume": 366900
+    },
+    {
+      "date": "2026-12-10",
+      "open": 628.1099853515625,
+      "high": 639.22998046875,
+      "low": 628.1199951171875,
+      "close": 636.5,
+      "volume": 14360
     }
   ]
 }
