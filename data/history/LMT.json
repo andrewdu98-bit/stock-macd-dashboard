@@ -1,9 +1,9 @@
 {
   "symbol": "LMT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-10T14:46:46.048Z",
+  "updatedAt": "2026-12-11T14:49:38.406Z",
   "start": "2016-12-12",
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20106,8 +20106,16 @@
       "open": 620,
       "high": 624.989990234375,
       "low": 616.6300048828125,
-      "close": 620.1599731445312,
-      "volume": 33530
+      "close": 618.3499755859375,
+      "volume": 737900
+    },
+    {
+      "date": "2026-12-11",
+      "open": 614.114990234375,
+      "high": 619.4899291992188,
+      "low": 611.8800048828125,
+      "close": 615.5250244140625,
+      "volume": 33819
     }
   ]
 }

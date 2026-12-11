@@ -1,9 +1,9 @@
 {
   "symbol": "HUM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-10T14:46:42.608Z",
+  "updatedAt": "2026-12-11T14:49:34.758Z",
   "start": "2016-12-12",
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20080,10 +20080,18 @@
     {
       "date": "2026-12-10",
       "open": 428.19000244140625,
-      "high": 427.9800109863281,
-      "low": 415.0127868652344,
-      "close": 424.19000244140625,
-      "volume": 199378
+      "high": 436.5,
+      "low": 415,
+      "close": 425.25,
+      "volume": 2122300
+    },
+    {
+      "date": "2026-12-11",
+      "open": 425.0799865722656,
+      "high": 427.385009765625,
+      "low": 422.57000732421875,
+      "close": 423.9599914550781,
+      "volume": 34357
     }
   ]
 }

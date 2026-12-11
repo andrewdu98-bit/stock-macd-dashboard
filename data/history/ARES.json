@@ -1,9 +1,9 @@
 {
   "symbol": "ARES",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-10T14:46:29.622Z",
+  "updatedAt": "2026-12-11T14:49:21.341Z",
   "start": "2016-12-12",
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "rows": [
     {
       "date": "2016-12-12",
@@ -20089,9 +20089,17 @@
       "date": "2026-12-10",
       "open": 132.4499969482422,
       "high": 134,
-      "low": 130.77999877929688,
-      "close": 131.9149932861328,
-      "volume": 93317
+      "low": 128.24000549316406,
+      "close": 128.25,
+      "volume": 2169600
+    },
+    {
+      "date": "2026-12-11",
+      "open": 128.2100067138672,
+      "high": 129.1750030517578,
+      "low": 127.51000213623047,
+      "close": 128.4600067138672,
+      "volume": 51714
     }
   ]
 }

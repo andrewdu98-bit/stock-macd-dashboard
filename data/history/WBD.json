@@ -1,7 +1,7 @@
 {
   "symbol": "WBD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-10T14:46:59.879Z",
+  "updatedAt": "2026-12-11T14:49:53.296Z",
   "start": "2016-12-12",
   "end": "2026-10-07",
   "rows": [
