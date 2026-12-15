@@ -1,9 +1,9 @@
 {
   "symbol": "MSFU",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-14T14:51:48.069Z",
+  "updatedAt": "2026-12-15T14:50:39.363Z",
   "start": "2022-09-07",
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "rows": [
     {
       "date": "2022-09-07",
@@ -8575,11 +8575,19 @@
     },
     {
       "date": "2026-12-14",
-      "open": 26.219999313354492,
+      "open": 26.25,
       "high": 26.549999237060547,
-      "low": 25.875,
-      "close": 26.25,
-      "volume": 555135
+      "low": 24.760000228881836,
+      "close": 24.790000915527344,
+      "volume": 2146400
+    },
+    {
+      "date": "2026-12-15",
+      "open": 25.5,
+      "high": 25.68000030517578,
+      "low": 25.200000762939453,
+      "close": 25.290000915527344,
+      "volume": 675065
     }
   ]
 }

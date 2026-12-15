@@ -1,9 +1,9 @@
 {
   "symbol": "RDDT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-14T14:51:53.795Z",
+  "updatedAt": "2026-12-15T14:50:44.362Z",
   "start": "2024-03-21",
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "rows": [
     {
       "date": "2024-03-21",
@@ -5489,9 +5489,17 @@
       "date": "2026-12-14",
       "open": 95.66999816894531,
       "high": 96.41999816894531,
-      "low": 94.23359680175781,
-      "close": 95.95500183105469,
-      "volume": 423348
+      "low": 93.06999969482422,
+      "close": 94.11000061035156,
+      "volume": 3713300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 92,
+      "high": 92.4000015258789,
+      "low": 88.44999694824219,
+      "close": 92.20999908447266,
+      "volume": 749304
     }
   ]
 }
