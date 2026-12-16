@@ -1,9 +1,9 @@
 {
   "symbol": "GEV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-15T14:50:31.534Z",
+  "updatedAt": "2026-12-16T14:47:07.596Z",
   "start": "2024-03-27",
-  "end": "2026-12-15",
+  "end": "2026-12-16",
   "rows": [
     {
       "date": "2024-03-27",
@@ -5465,9 +5465,17 @@
       "date": "2026-12-15",
       "open": 711.989990234375,
       "high": 730.614990234375,
-      "low": 712,
-      "close": 719.8099975585938,
-      "volume": 373310
+      "low": 706.1599731445312,
+      "close": 706.1599731445312,
+      "volume": 3011200
+    },
+    {
+      "date": "2026-12-16",
+      "open": 737,
+      "high": 756.22998046875,
+      "low": 737,
+      "close": 747.7550048828125,
+      "volume": 555664
     }
   ]
 }
