@@ -1,9 +1,9 @@
 {
   "symbol": "NVR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:18.978Z",
+  "updatedAt": "2026-12-17T14:46:45.835Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20073,9 +20073,17 @@
       "date": "2026-12-16",
       "open": 4951.8701171875,
       "high": 5000,
-      "low": 4860.009765625,
-      "close": 4950,
-      "volume": 4117
+      "low": 4860,
+      "close": 4920.1298828125,
+      "volume": 36500
+    },
+    {
+      "date": "2026-12-17",
+      "open": 4850.27001953125,
+      "high": 4899.30517578125,
+      "low": 4849.15478515625,
+      "close": 4920.1298828125,
+      "volume": 2113
     }
   ]
 }

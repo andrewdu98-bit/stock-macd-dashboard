@@ -1,9 +1,9 @@
 {
   "symbol": "MCD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:14.970Z",
+  "updatedAt": "2026-12-17T14:46:42.580Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-16",
       "open": 278,
-      "high": 282.7149963378906,
+      "high": 282.7200012207031,
       "low": 277.0199890136719,
-      "close": 282.2641906738281,
-      "volume": 289374
+      "close": 279,
+      "volume": 6007000
+    },
+    {
+      "date": "2026-12-17",
+      "open": 275.04998779296875,
+      "high": 278,
+      "low": 274.79998779296875,
+      "close": 276.92498779296875,
+      "volume": 221718
     }
   ]
 }

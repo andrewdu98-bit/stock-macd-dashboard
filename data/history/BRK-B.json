@@ -1,9 +1,9 @@
 {
   "symbol": "BRK-B",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:46:57.102Z",
+  "updatedAt": "2026-12-17T14:46:26.967Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-16",
       "open": 550,
-      "high": 552.6464233398438,
+      "high": 558.77001953125,
       "low": 549.5900268554688,
-      "close": 551.77001953125,
-      "volume": 344491
+      "close": 558.1699829101562,
+      "volume": 5463200
+    },
+    {
+      "date": "2026-12-17",
+      "open": 556.2249755859375,
+      "high": 558.0999755859375,
+      "low": 555.010009765625,
+      "close": 557.7999877929688,
+      "volume": 318027
     }
   ]
 }

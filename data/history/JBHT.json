@@ -1,9 +1,9 @@
 {
   "symbol": "JBHT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:11.669Z",
+  "updatedAt": "2026-12-17T14:46:39.760Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20073,9 +20073,17 @@
       "date": "2026-12-16",
       "open": 213.32000732421875,
       "high": 213.32000732421875,
-      "low": 210.35000610351562,
-      "close": 210.35000610351562,
-      "volume": 30264
+      "low": 208.88999938964844,
+      "close": 210.89999389648438,
+      "volume": 1162200
+    },
+    {
+      "date": "2026-12-17",
+      "open": 212.25,
+      "high": 214.3800048828125,
+      "low": 212.25,
+      "close": 213.58999633789062,
+      "volume": 54320
     }
   ]
 }

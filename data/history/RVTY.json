@@ -1,9 +1,9 @@
 {
   "symbol": "RVTY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:25.283Z",
+  "updatedAt": "2026-12-17T14:46:50.251Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20072,10 +20072,18 @@
     {
       "date": "2026-12-16",
       "open": 147.7899932861328,
-      "high": 149,
-      "low": 147,
-      "close": 148.6999969482422,
-      "volume": 34438
+      "high": 157.75999450683594,
+      "low": 146.72999572753906,
+      "close": 156.16000366210938,
+      "volume": 1412200
+    },
+    {
+      "date": "2026-12-17",
+      "open": 158.97999572753906,
+      "high": 160,
+      "low": 157.35000610351562,
+      "close": 157.58999633789062,
+      "volume": 119324
     }
   ]
 }

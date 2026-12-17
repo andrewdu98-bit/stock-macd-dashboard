@@ -1,9 +1,9 @@
 {
   "symbol": "SLB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:25.902Z",
+  "updatedAt": "2026-12-17T14:46:50.769Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20097,9 +20097,17 @@
       "date": "2026-12-16",
       "open": 42,
       "high": 42.470001220703125,
-      "low": 42,
-      "close": 42.22999954223633,
-      "volume": 788281
+      "low": 41.650001525878906,
+      "close": 41.900001525878906,
+      "volume": 13713100
+    },
+    {
+      "date": "2026-12-17",
+      "open": 42.220001220703125,
+      "high": 42.88999938964844,
+      "low": 42.18000030517578,
+      "close": 42.849998474121094,
+      "volume": 702287
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "symbol": "ALGN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:46:52.980Z",
+  "updatedAt": "2026-12-17T14:46:23.346Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20072,10 +20072,18 @@
     {
       "date": "2026-12-16",
       "open": 140.8000030517578,
-      "high": 141.5,
+      "high": 144.00999450683594,
       "low": 140.39999389648438,
-      "close": 141.5,
-      "volume": 10547
+      "close": 142.41000366210938,
+      "volume": 891400
+    },
+    {
+      "date": "2026-12-17",
+      "open": 142.6999969482422,
+      "high": 143.0500030517578,
+      "low": 140.01699829101562,
+      "close": 142.40499877929688,
+      "volume": 14276
     }
   ]
 }

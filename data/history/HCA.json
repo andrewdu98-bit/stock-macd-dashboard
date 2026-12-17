@@ -1,9 +1,9 @@
 {
   "symbol": "HCA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:09.002Z",
+  "updatedAt": "2026-12-17T14:46:37.279Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20072,10 +20072,18 @@
     {
       "date": "2026-12-16",
       "open": 465.8800048828125,
-      "high": 472.3399963378906,
+      "high": 481.5400085449219,
       "low": 460.25,
-      "close": 471.9100036621094,
-      "volume": 35161
+      "close": 478.9700012207031,
+      "volume": 1144200
+    },
+    {
+      "date": "2026-12-17",
+      "open": 475.6400146484375,
+      "high": 478.6650085449219,
+      "low": 472.95001220703125,
+      "close": 477.5,
+      "volume": 34027
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "symbol": "STX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:27.016Z",
+  "updatedAt": "2026-12-17T14:46:51.912Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20095,11 +20095,19 @@
     },
     {
       "date": "2026-12-16",
-      "open": 548.6400146484375,
-      "high": 569.0700073242188,
-      "low": 548.5,
-      "close": 552.5250244140625,
-      "volume": 470335
+      "open": 549,
+      "high": 569.75,
+      "low": 537.719970703125,
+      "close": 567.5599975585938,
+      "volume": 4173200
+    },
+    {
+      "date": "2026-12-17",
+      "open": 605.5,
+      "high": 623.0499877929688,
+      "low": 604.3699951171875,
+      "close": 617.260009765625,
+      "volume": 588841
     }
   ]
 }

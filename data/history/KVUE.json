@@ -1,7 +1,7 @@
 {
   "symbol": "KVUE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:12.972Z",
+  "updatedAt": "2026-12-17T14:46:40.819Z",
   "start": "2023-05-04",
   "end": "2026-11-02",
   "rows": [

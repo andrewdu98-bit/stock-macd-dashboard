@@ -1,9 +1,9 @@
 {
   "symbol": "JBL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-16T14:47:11.837Z",
+  "updatedAt": "2026-12-17T14:46:39.801Z",
   "start": "2016-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20074,8 +20074,16 @@
       "open": 287.0799865722656,
       "high": 293.5,
       "low": 266.7200012207031,
-      "close": 268.4725036621094,
-      "volume": 1081147
+      "close": 287.4200134277344,
+      "volume": 4694300
+    },
+    {
+      "date": "2026-12-17",
+      "open": 291,
+      "high": 297.4700012207031,
+      "low": 288.0199890136719,
+      "close": 296.8699951171875,
+      "volume": 398963
     }
   ]
 }
