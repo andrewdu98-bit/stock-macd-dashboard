@@ -1,9 +1,9 @@
 {
   "symbol": "LYB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-17T14:46:42.220Z",
+  "updatedAt": "2026-12-18T14:51:54.623Z",
   "start": "2016-12-19",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20104,10 +20104,18 @@
     {
       "date": "2026-12-17",
       "open": 45.59000015258789,
-      "high": 45.93000030517578,
+      "high": 47,
       "low": 45.34000015258789,
-      "close": 45.5,
-      "volume": 383190
+      "close": 46.5,
+      "volume": 7068000
+    },
+    {
+      "date": "2026-12-18",
+      "open": 46.70000076293945,
+      "high": 46.87990188598633,
+      "low": 46.3650016784668,
+      "close": 46.529998779296875,
+      "volume": 752199
     }
   ]
 }

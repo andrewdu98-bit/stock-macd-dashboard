@@ -1,9 +1,9 @@
 {
   "symbol": "AXON",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-17T14:46:25.312Z",
+  "updatedAt": "2026-12-18T14:51:37.712Z",
   "start": "2016-12-19",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20079,11 +20079,19 @@
     },
     {
       "date": "2026-12-17",
-      "open": 386.7300109863281,
-      "high": 395.9100036621094,
+      "open": 389.3599853515625,
+      "high": 418.3900146484375,
       "low": 385.05999755859375,
-      "close": 395.2099914550781,
-      "volume": 34707
+      "close": 414.6099853515625,
+      "volume": 1736200
+    },
+    {
+      "date": "2026-12-18",
+      "open": 420.375,
+      "high": 438,
+      "low": 420.375,
+      "close": 435.2325134277344,
+      "volume": 306931
     }
   ]
 }

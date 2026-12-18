@@ -1,9 +1,9 @@
 {
   "symbol": "PWR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-17T14:46:48.705Z",
+  "updatedAt": "2026-12-18T14:52:01.162Z",
   "start": "2016-12-19",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20104,10 +20104,18 @@
     {
       "date": "2026-12-17",
       "open": 628.5599975585938,
-      "high": 642.1699829101562,
+      "high": 657.469970703125,
       "low": 627.5,
-      "close": 637.75,
-      "volume": 150218
+      "close": 652.510009765625,
+      "volume": 1887300
+    },
+    {
+      "date": "2026-12-18",
+      "open": 650.0800170898438,
+      "high": 664,
+      "low": 649.3350219726562,
+      "close": 661.5399780273438,
+      "volume": 151557
     }
   ]
 }

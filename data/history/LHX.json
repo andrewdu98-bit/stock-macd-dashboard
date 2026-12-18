@@ -1,9 +1,9 @@
 {
   "symbol": "LHX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-17T14:46:41.203Z",
+  "updatedAt": "2026-12-18T14:51:53.604Z",
   "start": "2016-12-19",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20088,10 +20088,18 @@
     {
       "date": "2026-12-17",
       "open": 254.83999633789062,
-      "high": 258.010009765625,
+      "high": 259.489990234375,
       "low": 254.83999633789062,
-      "close": 256.3299865722656,
-      "volume": 27198
+      "close": 257.9700012207031,
+      "volume": 1088000
+    },
+    {
+      "date": "2026-12-18",
+      "open": 259,
+      "high": 260.885009765625,
+      "low": 258.5,
+      "close": 259.25,
+      "volume": 284358
     }
   ]
 }

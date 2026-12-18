@@ -1,9 +1,9 @@
 {
   "symbol": "ADI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-17T14:46:22.646Z",
+  "updatedAt": "2026-12-18T14:51:34.924Z",
   "start": "2016-12-19",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "rows": [
     {
       "date": "2016-12-19",
@@ -20103,11 +20103,19 @@
     },
     {
       "date": "2026-12-17",
-      "open": 349,
-      "high": 353.45001220703125,
+      "open": 349.2200012207031,
+      "high": 363.3800048828125,
       "low": 346.5799865722656,
-      "close": 353.3999938964844,
-      "volume": 235935
+      "close": 362.8599853515625,
+      "volume": 5217700
+    },
+    {
+      "date": "2026-12-18",
+      "open": 355,
+      "high": 362.8900146484375,
+      "low": 355,
+      "close": 361.3500061035156,
+      "volume": 630287
     }
   ]
 }
