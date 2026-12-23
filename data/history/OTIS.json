@@ -1,9 +1,9 @@
 {
   "symbol": "OTIS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-22T14:48:54.186Z",
+  "updatedAt": "2026-12-23T14:49:05.200Z",
   "start": "2020-03-19",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "rows": [
     {
       "date": "2020-03-19",
@@ -13583,11 +13583,19 @@
     },
     {
       "date": "2026-12-22",
-      "open": 70.23999786376953,
-      "high": 70.6050033569336,
-      "low": 70.08000183105469,
-      "close": 70.31999969482422,
-      "volume": 128112
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-23",
+      "open": 71,
+      "high": 71.16999816894531,
+      "low": 70.94499969482422,
+      "close": 71.0199966430664,
+      "volume": 43018
     }
   ]
 }

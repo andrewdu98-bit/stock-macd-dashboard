@@ -1,9 +1,9 @@
 {
   "symbol": "VICI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-22T14:49:02.365Z",
+  "updatedAt": "2026-12-23T14:49:13.744Z",
   "start": "2018-01-02",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "rows": [
     {
       "date": "2018-01-02",
@@ -18047,11 +18047,19 @@
     },
     {
       "date": "2026-12-22",
-      "open": 23.700000762939453,
-      "high": 23.700000762939453,
-      "low": 23.59000015258789,
-      "close": 23.6299991607666,
-      "volume": 308622
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-23",
+      "open": 23.829999923706055,
+      "high": 23.854999542236328,
+      "low": 23.774999618530273,
+      "close": 23.81999969482422,
+      "volume": 257052
     }
   ]
 }

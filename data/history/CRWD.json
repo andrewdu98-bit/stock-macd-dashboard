@@ -1,9 +1,9 @@
 {
   "symbol": "CRWD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-22T14:48:38.231Z",
+  "updatedAt": "2026-12-23T14:48:49.211Z",
   "start": "2019-06-12",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "rows": [
     {
       "date": "2019-06-12",
@@ -15147,15 +15147,23 @@
       "high": 260.42999267578125,
       "low": 250.25,
       "close": 256.1199951171875,
-      "volume": 9938900
+      "volume": 9955100
     },
     {
       "date": "2026-12-22",
-      "open": 254.08999633789062,
-      "high": 255.10000610351562,
-      "low": 249.64999389648438,
-      "close": 251.2751007080078,
-      "volume": 1057388
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-23",
+      "open": 253,
+      "high": 256.80999755859375,
+      "low": 250.72169494628906,
+      "close": 253.8699951171875,
+      "volume": 559079
     }
   ]
 }

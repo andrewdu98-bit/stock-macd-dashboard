@@ -1,9 +1,9 @@
 {
   "symbol": "TSMX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-22T14:49:00.984Z",
+  "updatedAt": "2026-12-23T14:49:12.293Z",
   "start": "2024-10-03",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "rows": [
     {
       "date": "2024-10-03",
@@ -4455,11 +4455,19 @@
     },
     {
       "date": "2026-12-22",
-      "open": 37.18000030517578,
-      "high": 37.52000045776367,
-      "low": 36.779998779296875,
-      "close": 37.10749816894531,
-      "volume": 456073
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-23",
+      "open": 36.220001220703125,
+      "high": 37.63949966430664,
+      "low": 36.122100830078125,
+      "close": 37.63949966430664,
+      "volume": 132488
     }
   ]
 }

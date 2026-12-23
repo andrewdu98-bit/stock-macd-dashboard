@@ -1,9 +1,9 @@
 {
   "symbol": "AMZU",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-22T14:48:32.498Z",
+  "updatedAt": "2026-12-23T14:48:43.290Z",
   "start": "2022-09-07",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "rows": [
     {
       "date": "2022-09-07",
@@ -8623,11 +8623,19 @@
     },
     {
       "date": "2026-12-22",
-      "open": 37.75,
-      "high": 38,
-      "low": 37.59000015258789,
-      "close": 37.68009948730469,
-      "volume": 242307
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-23",
+      "open": 38.44499969482422,
+      "high": 38.44499969482422,
+      "low": 37.94879913330078,
+      "close": 38.36370086669922,
+      "volume": 86720
     }
   ]
 }

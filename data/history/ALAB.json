@@ -1,9 +1,9 @@
 {
   "symbol": "ALAB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-22T14:48:31.993Z",
+  "updatedAt": "2026-12-23T14:48:42.666Z",
   "start": "2024-03-20",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "rows": [
     {
       "date": "2024-03-20",
@@ -5539,15 +5539,23 @@
       "high": 233,
       "low": 217.57000732421875,
       "close": 224.49000549316406,
-      "volume": 4745200
+      "volume": 4758700
     },
     {
       "date": "2026-12-22",
-      "open": 209.0500030517578,
-      "high": 209.6199951171875,
-      "low": 201.5500946044922,
-      "close": 205.53140258789062,
-      "volume": 773943
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-23",
+      "open": 204.25,
+      "high": 209.42950439453125,
+      "low": 202.42999267578125,
+      "close": 209.1699981689453,
+      "volume": 281796
     }
   ]
 }

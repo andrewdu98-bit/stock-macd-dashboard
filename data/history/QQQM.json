@@ -1,9 +1,9 @@
 {
   "symbol": "QQQM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-22T14:49:05.070Z",
+  "updatedAt": "2026-12-23T14:49:16.481Z",
   "start": "2020-10-13",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "rows": [
     {
       "date": "2020-10-13",
@@ -12447,11 +12447,19 @@
     },
     {
       "date": "2026-12-22",
-      "open": 275.9620056152344,
-      "high": 275.9620056152344,
-      "low": 274.4800109863281,
-      "close": 274.54998779296875,
-      "volume": 575602
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-23",
+      "open": 275.0849914550781,
+      "high": 277.0899963378906,
+      "low": 274.4200134277344,
+      "close": 277.03009033203125,
+      "volume": 377446
     }
   ]
 }
