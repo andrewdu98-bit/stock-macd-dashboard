@@ -1,9 +1,9 @@
 {
   "symbol": "ISRG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-23T14:48:58.116Z",
+  "updatedAt": "2026-12-24T14:47:05.771Z",
   "start": "2016-12-27",
-  "end": "2026-12-23",
+  "end": "2026-12-24",
   "rows": [
     {
       "date": "2016-12-27",
@@ -20087,19 +20087,27 @@
     },
     {
       "date": "2026-12-22",
-      "open": 0,
-      "high": 0,
-      "low": 0,
-      "close": 0,
-      "volume": 0
+      "open": 433.5,
+      "high": 435.9700012207031,
+      "low": 428.4599914550781,
+      "close": 431.7200012207031,
+      "volume": 1917000
     },
     {
       "date": "2026-12-23",
-      "open": 434.125,
-      "high": 434.125,
-      "low": 432,
-      "close": 432.4100036621094,
-      "volume": 52496
+      "open": 434.1300048828125,
+      "high": 436.8399963378906,
+      "low": 431,
+      "close": 436,
+      "volume": 2127900
+    },
+    {
+      "date": "2026-12-24",
+      "open": 438.79998779296875,
+      "high": 439.04998779296875,
+      "low": 437,
+      "close": 438,
+      "volume": 32728
     }
   ]
 }

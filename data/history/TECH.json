@@ -1,7 +1,7 @@
 {
   "symbol": "TECH",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-23T14:49:11.122Z",
+  "updatedAt": "2026-12-24T14:47:17.036Z",
   "start": "2016-12-27",
   "end": "2026-12-03",
   "rows": [
