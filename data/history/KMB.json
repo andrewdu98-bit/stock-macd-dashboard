@@ -1,7 +1,7 @@
 {
   "symbol": "KMB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:06.728Z",
+  "updatedAt": "2026-12-25T14:49:55.871Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-24",
       "open": 101.6500015258789,
-      "high": 102.05999755859375,
-      "low": 101.48500061035156,
-      "close": 101.68000030517578,
-      "volume": 122444
+      "high": 103.43000030517578,
+      "low": 101.48999786376953,
+      "close": 103.3499984741211,
+      "volume": 2754600
     }
   ]
 }

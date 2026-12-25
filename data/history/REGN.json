@@ -1,7 +1,7 @@
 {
   "symbol": "REGN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:14.282Z",
+  "updatedAt": "2026-12-25T14:50:04.122Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 1045.72998046875,
-      "high": 1051.6099853515625,
+      "high": 1055.050048828125,
       "low": 1045,
-      "close": 1046.9200439453125,
-      "volume": 23430
+      "close": 1049.510009765625,
+      "volume": 263900
     }
   ]
 }

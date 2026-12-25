@@ -1,7 +1,7 @@
 {
   "symbol": "AMCR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:52.290Z",
+  "updatedAt": "2026-12-25T14:49:40.188Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-24",
       "open": 41.09000015258789,
-      "high": 41.22999954223633,
+      "high": 41.599998474121094,
       "low": 40.91999816894531,
-      "close": 41.185001373291016,
-      "volume": 45222
+      "close": 41.38999938964844,
+      "volume": 2094300
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "TRMB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:17.732Z",
+  "updatedAt": "2026-12-25T14:50:08.101Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 56.70500183105469,
-      "high": 57.29999923706055,
-      "low": 56.70500183105469,
-      "close": 57.16999816894531,
-      "volume": 58524
+      "open": 56.83000183105469,
+      "high": 58.33000183105469,
+      "low": 56.709999084472656,
+      "close": 58.290000915527344,
+      "volume": 1311600
     }
   ]
 }

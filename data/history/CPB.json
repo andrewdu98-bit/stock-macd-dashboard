@@ -1,7 +1,7 @@
 {
   "symbol": "CPB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:57.547Z",
+  "updatedAt": "2026-12-25T14:49:45.894Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 20.18000030517578,
-      "high": 20.31999969482422,
+      "open": 20.149999618530273,
+      "high": 20.68000030517578,
       "low": 20.1200008392334,
-      "close": 20.243499755859375,
-      "volume": 139104
+      "close": 20.610000610351562,
+      "volume": 2987600
     }
   ]
 }

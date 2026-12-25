@@ -1,7 +1,7 @@
 {
   "symbol": "QUBT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:13.937Z",
+  "updatedAt": "2026-12-25T14:50:03.795Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 5.820000171661377,
       "low": 5.460000038146973,
       "close": 5.505000114440918,
-      "volume": 6312800
+      "volume": 6326600
     },
     {
       "date": "2026-12-24",
-      "open": 5.489999771118164,
-      "high": 5.53000020980835,
-      "low": 5.400000095367432,
-      "close": 5.525000095367432,
-      "volume": 505976
+      "open": 5.449999809265137,
+      "high": 5.599999904632568,
+      "low": 5.394999980926514,
+      "close": 5.539999961853027,
+      "volume": 4669200
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "GRMN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:03.554Z",
+  "updatedAt": "2026-12-25T14:49:52.393Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 282.1600036621094,
-      "high": 283.1199951171875,
+      "high": 285.7099914550781,
       "low": 281.45001220703125,
-      "close": 281.5400085449219,
-      "volume": 9944
+      "close": 285.7099914550781,
+      "volume": 293300
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "VLTO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:19.405Z",
+  "updatedAt": "2026-12-25T14:50:10.013Z",
   "start": "2023-10-04",
   "end": "2026-12-24",
   "rows": [
@@ -6480,10 +6480,10 @@
     {
       "date": "2026-12-24",
       "open": 116.97000122070312,
-      "high": 116.97000122070312,
+      "high": 117.7699966430664,
       "low": 116.50499725341797,
-      "close": 116.76000213623047,
-      "volume": 13890
+      "close": 117.6500015258789,
+      "volume": 761100
     }
   ]
 }

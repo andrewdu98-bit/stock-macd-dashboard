@@ -1,7 +1,7 @@
 {
   "symbol": "TRGP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:17.678Z",
+  "updatedAt": "2026-12-25T14:50:08.057Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 311.2699890136719,
-      "high": 314.44000244140625,
+      "high": 318.20001220703125,
       "low": 311.2699890136719,
-      "close": 313.3900146484375,
-      "volume": 23554
+      "close": 316.5199890136719,
+      "volume": 531100
     }
   ]
 }

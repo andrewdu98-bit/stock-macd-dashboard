@@ -1,7 +1,7 @@
 {
   "symbol": "IDXX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:05.093Z",
+  "updatedAt": "2026-12-25T14:49:54.050Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20079,11 +20079,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 729.25,
-      "high": 729.25,
-      "low": 727.5250244140625,
-      "close": 727.8499755859375,
-      "volume": 5256
+      "open": 726.97998046875,
+      "high": 732.969970703125,
+      "low": 726.3900146484375,
+      "close": 732.1400146484375,
+      "volume": 110600
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "TTD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:18.191Z",
+  "updatedAt": "2026-12-25T14:50:08.746Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 15.100000381469727,
-      "high": 15.354999542236328,
-      "low": 15.0600004196167,
-      "close": 15.210000038146973,
-      "volume": 901315
+      "high": 15.510000228881836,
+      "low": 15.050000190734863,
+      "close": 15.329999923706055,
+      "volume": 8810100
     }
   ]
 }

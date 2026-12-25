@@ -1,7 +1,7 @@
 {
   "symbol": "QCOM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:13.917Z",
+  "updatedAt": "2026-12-25T14:50:03.823Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 163.60000610351562,
-      "high": 164.97999572753906,
-      "low": 163.02000427246094,
-      "close": 164.7899932861328,
-      "volume": 213436
+      "open": 163.6199951171875,
+      "high": 166.1999969482422,
+      "low": 163,
+      "close": 164.86000061035156,
+      "volume": 3426000
     }
   ]
 }

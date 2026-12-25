@@ -1,7 +1,7 @@
 {
   "symbol": "TKO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:17.321Z",
+  "updatedAt": "2026-12-25T14:50:07.663Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 224.66000366210938,
-      "high": 226.86639404296875,
+      "high": 227.63999938964844,
       "low": 224.22999572753906,
-      "close": 224.4149932861328,
-      "volume": 10628
+      "close": 227.0500030517578,
+      "volume": 367500
     }
   ]
 }

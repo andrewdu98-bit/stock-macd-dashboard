@@ -1,7 +1,7 @@
 {
   "symbol": "GIS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:03.002Z",
+  "updatedAt": "2026-12-25T14:49:51.869Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 30.280000686645508,
-      "high": 30.552499771118164,
-      "low": 30.252500534057617,
-      "close": 30.4950008392334,
-      "volume": 320027
+      "high": 31.020000457763672,
+      "low": 30.25,
+      "close": 30.93000030517578,
+      "volume": 4307300
     }
   ]
 }

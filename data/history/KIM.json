@@ -1,7 +1,7 @@
 {
   "symbol": "KIM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:06.602Z",
+  "updatedAt": "2026-12-25T14:49:55.851Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 24.969999313354492,
-      "high": 24.969999313354492,
-      "low": 24.81999969482422,
-      "close": 24.84000015258789,
-      "volume": 78602
+      "high": 25.06999969482422,
+      "low": 24.809999465942383,
+      "close": 25.040000915527344,
+      "volume": 2378800
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "GILD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:02.965Z",
+  "updatedAt": "2026-12-25T14:49:51.738Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 162.8000030517578,
-      "high": 163.2100067138672,
+      "open": 162.91000366210938,
+      "high": 163.4499969482422,
       "low": 162.00999450683594,
-      "close": 162.5,
-      "volume": 97987
+      "close": 163.3300018310547,
+      "volume": 1984100
     }
   ]
 }

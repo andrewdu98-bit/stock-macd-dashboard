@@ -1,7 +1,7 @@
 {
   "symbol": "ALNY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:52.108Z",
+  "updatedAt": "2026-12-25T14:49:40.002Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20087,11 +20087,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 173.99000549316406,
-      "high": 175.34500122070312,
-      "low": 173.5,
-      "close": 173.7899932861328,
-      "volume": 94326
+      "open": 173.30999755859375,
+      "high": 175.47999572753906,
+      "low": 171.85000610351562,
+      "close": 172,
+      "volume": 1450800
     }
   ]
 }

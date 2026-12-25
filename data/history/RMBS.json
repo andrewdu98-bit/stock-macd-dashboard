@@ -1,7 +1,7 @@
 {
   "symbol": "RMBS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:14.561Z",
+  "updatedAt": "2026-12-25T14:50:04.579Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-24",
       "open": 95.86000061035156,
       "high": 96.33000183105469,
-      "low": 95.05000305175781,
-      "close": 95.54499816894531,
-      "volume": 34680
+      "low": 93.4800033569336,
+      "close": 94.3499984741211,
+      "volume": 395100
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "LNG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:07.676Z",
+  "updatedAt": "2026-12-25T14:49:56.966Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 309.6199951171875,
-      "high": 313,
+      "high": 315.69000244140625,
       "low": 309.6199951171875,
-      "close": 311.66009521484375,
-      "volume": 61054
+      "close": 314.6000061035156,
+      "volume": 692500
     }
   ]
 }

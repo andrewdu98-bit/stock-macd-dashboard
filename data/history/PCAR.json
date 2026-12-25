@@ -1,7 +1,7 @@
 {
   "symbol": "PCAR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:12.174Z",
+  "updatedAt": "2026-12-25T14:50:01.784Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 106.9800033569336,
-      "high": 106.9800033569336,
+      "high": 107.52999877929688,
       "low": 106.27999877929688,
-      "close": 106.36630249023438,
-      "volume": 36893
+      "close": 107.52999877929688,
+      "volume": 1102400
     }
   ]
 }

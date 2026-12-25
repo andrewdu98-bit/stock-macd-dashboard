@@ -1,7 +1,7 @@
 {
   "symbol": "CNP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:57.000Z",
+  "updatedAt": "2026-12-25T14:49:45.315Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 40.43000030517578,
-      "high": 40.525001525878906,
+      "high": 40.86000061035156,
       "low": 40.34000015258789,
-      "close": 40.41999816894531,
-      "volume": 49757
+      "close": 40.84000015258789,
+      "volume": 1019200
     }
   ]
 }

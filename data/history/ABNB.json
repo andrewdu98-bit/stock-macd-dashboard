@@ -1,7 +1,7 @@
 {
   "symbol": "ABNB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:51.010Z",
+  "updatedAt": "2026-12-25T14:49:38.807Z",
   "start": "2020-12-10",
   "end": "2026-12-24",
   "rows": [
@@ -12136,10 +12136,10 @@
     {
       "date": "2026-12-24",
       "open": 183.9499969482422,
-      "high": 185.5175018310547,
+      "high": 185.51800537109375,
       "low": 183.63999938964844,
-      "close": 184.99000549316406,
-      "volume": 79787
+      "close": 184.6199951171875,
+      "volume": 1068900
     }
   ]
 }

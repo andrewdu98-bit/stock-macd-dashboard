@@ -1,7 +1,7 @@
 {
   "symbol": "WAB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:19.927Z",
+  "updatedAt": "2026-12-25T14:50:10.605Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 289.7799987792969,
-      "high": 290.3299865722656,
-      "low": 288.5231018066406,
-      "close": 289.6499938964844,
-      "volume": 9465
+      "high": 291.94000244140625,
+      "low": 288.5199890136719,
+      "close": 290.8299865722656,
+      "volume": 235700
     }
   ]
 }

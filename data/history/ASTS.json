@@ -1,7 +1,7 @@
 {
   "symbol": "ASTS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:53.332Z",
+  "updatedAt": "2026-12-25T14:49:41.298Z",
   "start": "2019-11-01",
   "end": "2026-12-24",
   "rows": [
@@ -14363,15 +14363,15 @@
       "high": 31.131000518798828,
       "low": 28.385000228881836,
       "close": 28.559999465942383,
-      "volume": 16955800
+      "volume": 17055600
     },
     {
       "date": "2026-12-24",
-      "open": 28.530000686645508,
+      "open": 28.520000457763672,
       "high": 29.1200008392334,
-      "low": 28.200000762939453,
-      "close": 28.6299991607666,
-      "volume": 1653604
+      "low": 27.75,
+      "close": 27.829999923706055,
+      "volume": 9197200
     }
   ]
 }

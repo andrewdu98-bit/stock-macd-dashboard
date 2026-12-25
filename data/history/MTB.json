@@ -1,7 +1,7 @@
 {
   "symbol": "MTB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:09.972Z",
+  "updatedAt": "2026-12-25T14:49:59.462Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 191.5800018310547,
-      "high": 191.5800018310547,
-      "low": 190.5800018310547,
-      "close": 191.17999267578125,
-      "volume": 12999
+      "high": 192.47999572753906,
+      "low": 190.5399932861328,
+      "close": 192.07000732421875,
+      "volume": 296800
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "AMT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:52.501Z",
+  "updatedAt": "2026-12-25T14:49:40.478Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-24",
       "open": 201.8699951171875,
-      "high": 201.97999572753906,
-      "low": 201.43499755859375,
-      "close": 201.75,
-      "volume": 34140
+      "high": 204.2899932861328,
+      "low": 201.44000244140625,
+      "close": 204.2899932861328,
+      "volume": 613900
     }
   ]
 }

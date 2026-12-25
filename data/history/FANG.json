@@ -1,7 +1,7 @@
 {
   "symbol": "FANG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:01.364Z",
+  "updatedAt": "2026-12-25T14:49:50.075Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 172.35499572753906,
-      "high": 174.2899932861328,
-      "low": 172.35499572753906,
-      "close": 173.7949981689453,
-      "volume": 42133
+      "open": 172.08999633789062,
+      "high": 175.74000549316406,
+      "low": 172.08999633789062,
+      "close": 174.9499969482422,
+      "volume": 662100
     }
   ]
 }

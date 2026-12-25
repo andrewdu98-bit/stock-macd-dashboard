@@ -1,7 +1,7 @@
 {
   "symbol": "DLTR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:59.155Z",
+  "updatedAt": "2026-12-25T14:49:47.560Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 148.19000244140625,
-      "high": 149.81500244140625,
-      "low": 147.9344940185547,
-      "close": 148.86000061035156,
-      "volume": 40020
+      "high": 149.83999633789062,
+      "low": 147.14999389648438,
+      "close": 147.30999755859375,
+      "volume": 773600
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "DRAM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:59.432Z",
+  "updatedAt": "2026-12-25T14:49:47.939Z",
   "start": "2026-04-02",
   "end": "2026-12-24",
   "rows": [
@@ -1475,15 +1475,15 @@
       "high": 41.02000045776367,
       "low": 39.70000076293945,
       "close": 40.88999938964844,
-      "volume": 16693800
+      "volume": 16758400
     },
     {
       "date": "2026-12-24",
       "open": 40.540000915527344,
-      "high": 41.125,
-      "low": 40.505001068115234,
-      "close": 40.9900016784668,
-      "volume": 3208402
+      "high": 41.130001068115234,
+      "low": 40.13999938964844,
+      "close": 40.369998931884766,
+      "volume": 9693400
     }
   ]
 }

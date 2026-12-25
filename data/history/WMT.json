@@ -1,7 +1,7 @@
 {
   "symbol": "WMT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:20.490Z",
+  "updatedAt": "2026-12-25T14:50:11.289Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 123.5,
       "low": 122.63999938964844,
       "close": 123.3499984741211,
-      "volume": 20541100
+      "volume": 20559700
     },
     {
       "date": "2026-12-24",
-      "open": 124.01499938964844,
-      "high": 124.05000305175781,
+      "open": 124.0199966430664,
+      "high": 124.81999969482422,
       "low": 123.36000061035156,
-      "close": 123.54000091552734,
-      "volume": 590263
+      "close": 124.70999908447266,
+      "volume": 14563300
     }
   ]
 }

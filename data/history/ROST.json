@@ -1,7 +1,7 @@
 {
   "symbol": "ROST",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:14.783Z",
+  "updatedAt": "2026-12-25T14:50:04.892Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 197.86000061035156,
-      "high": 198.01499938964844,
-      "low": 195.55999755859375,
-      "close": 195.55999755859375,
-      "volume": 70400
+      "high": 198.02000427246094,
+      "low": 193.30999755859375,
+      "close": 193.74000549316406,
+      "volume": 1505500
     }
   ]
 }

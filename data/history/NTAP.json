@@ -1,7 +1,7 @@
 {
   "symbol": "NTAP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:10.998Z",
+  "updatedAt": "2026-12-25T14:50:00.503Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 202.8300018310547,
-      "high": 203.97000122070312,
-      "low": 202.125,
-      "close": 203.64500427246094,
-      "volume": 27671
+      "high": 208,
+      "low": 202.1300048828125,
+      "close": 206.17999267578125,
+      "volume": 687300
     }
   ]
 }

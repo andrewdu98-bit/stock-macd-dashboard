@@ -1,7 +1,7 @@
 {
   "symbol": "TMUS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:17.469Z",
+  "updatedAt": "2026-12-25T14:50:07.809Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 170,
-      "high": 171.32000732421875,
-      "low": 169.69500732421875,
-      "close": 170.66000366210938,
-      "volume": 70832
+      "open": 170.13999938964844,
+      "high": 173.11000061035156,
+      "low": 169.6999969482422,
+      "close": 172.88999938964844,
+      "volume": 1670800
     }
   ]
 }

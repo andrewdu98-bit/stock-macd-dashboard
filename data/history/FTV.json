@@ -1,7 +1,7 @@
 {
   "symbol": "FTV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:02.523Z",
+  "updatedAt": "2026-12-25T14:49:51.281Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 64.93000030517578,
-      "high": 64.98999786376953,
+      "high": 65.2750015258789,
       "low": 64.76000213623047,
-      "close": 64.93000030517578,
-      "volume": 18566
+      "close": 65.05000305175781,
+      "volume": 548300
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "DGX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:58.829Z",
+  "updatedAt": "2026-12-25T14:49:47.289Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 272.17999267578125,
-      "high": 271.79998779296875,
-      "low": 271.05999755859375,
-      "close": 271.1000061035156,
-      "volume": 9720
+      "high": 272.30999755859375,
+      "low": 270.9700012207031,
+      "close": 271.2099914550781,
+      "volume": 218400
     }
   ]
 }

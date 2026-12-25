@@ -1,7 +1,7 @@
 {
   "symbol": "CSX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:57.963Z",
+  "updatedAt": "2026-12-25T14:49:46.343Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 49,
-      "high": 49.459999084472656,
+      "open": 49.33000183105469,
+      "high": 49.54999923706055,
       "low": 49,
-      "close": 49.380001068115234,
-      "volume": 164025
+      "close": 49.5099983215332,
+      "volume": 3552800
     }
   ]
 }

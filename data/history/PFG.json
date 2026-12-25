@@ -1,7 +1,7 @@
 {
   "symbol": "PFG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:12.459Z",
+  "updatedAt": "2026-12-25T14:50:02.157Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 98.27999877929688,
-      "high": 98.69999694824219,
+      "high": 99.80000305175781,
       "low": 98.02999877929688,
-      "close": 98.58999633789062,
-      "volume": 10420
+      "close": 99.4800033569336,
+      "volume": 301800
     }
   ]
 }

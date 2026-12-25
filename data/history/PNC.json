@@ -1,7 +1,7 @@
 {
   "symbol": "PNC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:13.042Z",
+  "updatedAt": "2026-12-25T14:50:02.754Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-24",
       "open": 202.38999938964844,
-      "high": 202.5050048828125,
-      "low": 201.39999389648438,
-      "close": 202.2899932861328,
-      "volume": 29739
+      "high": 203.3300018310547,
+      "low": 201.30999755859375,
+      "close": 203,
+      "volume": 689400
     }
   ]
 }

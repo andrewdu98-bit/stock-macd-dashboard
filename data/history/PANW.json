@@ -1,7 +1,7 @@
 {
   "symbol": "PANW",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:12.041Z",
+  "updatedAt": "2026-12-25T14:50:01.674Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 501,
       "low": 490.010009765625,
       "close": 496.6000061035156,
-      "volume": 4206400
+      "volume": 4219300
     },
     {
       "date": "2026-12-24",
-      "open": 498.1600036621094,
-      "high": 504.8399963378906,
+      "open": 497.8999938964844,
+      "high": 506.9100036621094,
       "low": 496.79998779296875,
-      "close": 502.7449951171875,
-      "volume": 461974
+      "close": 500.95001220703125,
+      "volume": 2876200
     }
   ]
 }

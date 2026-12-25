@@ -1,7 +1,7 @@
 {
   "symbol": "CLX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:56.653Z",
+  "updatedAt": "2026-12-25T14:49:44.877Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 104.37999725341797,
-      "high": 105.08200073242188,
+      "high": 106.36000061035156,
       "low": 104.06999969482422,
-      "close": 104.8550033569336,
-      "volume": 66008
+      "close": 105.83999633789062,
+      "volume": 933900
     }
   ]
 }

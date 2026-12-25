@@ -1,7 +1,7 @@
 {
   "symbol": "APD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:52.924Z",
+  "updatedAt": "2026-12-25T14:49:40.871Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 294.2900085449219,
-      "high": 294.6700134277344,
-      "low": 293.4230041503906,
-      "close": 294.3374938964844,
-      "volume": 11257
+      "high": 296.4100036621094,
+      "low": 293.4200134277344,
+      "close": 296.1600036621094,
+      "volume": 213800
     }
   ]
 }

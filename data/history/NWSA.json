@@ -1,7 +1,7 @@
 {
   "symbol": "NWSA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:11.358Z",
+  "updatedAt": "2026-12-25T14:50:00.976Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 26.719999313354492,
-      "high": 26.829999923706055,
-      "low": 26.719999313354492,
-      "close": 26.780000686645508,
-      "volume": 36078
+      "open": 26.399999618530273,
+      "high": 26.90999984741211,
+      "low": 26.030000686645508,
+      "close": 26.8700008392334,
+      "volume": 994600
     }
   ]
 }

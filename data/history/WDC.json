@@ -1,7 +1,7 @@
 {
   "symbol": "WDC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:20.131Z",
+  "updatedAt": "2026-12-25T14:50:10.832Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 360,
-      "high": 364.95001220703125,
-      "low": 360,
-      "close": 363.7210998535156,
-      "volume": 251321
+      "high": 365.07000732421875,
+      "low": 357.8900146484375,
+      "close": 359.7699890136719,
+      "volume": 2781900
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "MRSH",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:09.546Z",
+  "updatedAt": "2026-12-25T14:49:59.004Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-24",
       "open": 212.0800018310547,
-      "high": 212.67999267578125,
+      "high": 214.2899932861328,
       "low": 211.44000244140625,
-      "close": 212.31500244140625,
-      "volume": 22522
+      "close": 214.2899932861328,
+      "volume": 578400
     }
   ]
 }

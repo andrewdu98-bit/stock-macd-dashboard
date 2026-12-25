@@ -1,7 +1,7 @@
 {
   "symbol": "AON",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:52.720Z",
+  "updatedAt": "2026-12-25T14:49:40.733Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20087,11 +20087,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 325.82000732421875,
-      "high": 326.7099914550781,
+      "open": 325.80999755859375,
+      "high": 329.0199890136719,
       "low": 323.9700012207031,
-      "close": 324,
-      "volume": 9999
+      "close": 328.79998779296875,
+      "volume": 329200
     }
   ]
 }

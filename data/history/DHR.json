@@ -1,7 +1,7 @@
 {
   "symbol": "DHR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:59.000Z",
+  "updatedAt": "2026-12-25T14:49:47.458Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 237.0500030517578,
-      "high": 237.7100067138672,
+      "high": 239.63999938964844,
       "low": 236.63999938964844,
-      "close": 236.94500732421875,
-      "volume": 31620
+      "close": 239.49000549316406,
+      "volume": 925200
     }
   ]
 }

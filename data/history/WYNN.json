@@ -1,7 +1,7 @@
 {
   "symbol": "WYNN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:20.795Z",
+  "updatedAt": "2026-12-25T14:50:11.550Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 79.20999908447266,
-      "high": 80.22949981689453,
-      "low": 78.79000091552734,
-      "close": 79.69999694824219,
-      "volume": 78399
+      "open": 78.94000244140625,
+      "high": 81.44999694824219,
+      "low": 78.58999633789062,
+      "close": 80.87000274658203,
+      "volume": 1090900
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "JCI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:06.153Z",
+  "updatedAt": "2026-12-25T14:49:55.224Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 142.77999877929688,
-      "high": 142.89999389648438,
-      "low": 142.4149932861328,
-      "close": 142.6199951171875,
-      "volume": 29269
+      "high": 143.25999450683594,
+      "low": 142.0800018310547,
+      "close": 142.3699951171875,
+      "volume": 1770000
     }
   ]
 }

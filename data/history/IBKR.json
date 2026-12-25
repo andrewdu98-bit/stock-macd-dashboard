@@ -1,7 +1,7 @@
 {
   "symbol": "IBKR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:04.900Z",
+  "updatedAt": "2026-12-25T14:49:53.849Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 82.66000366210938,
-      "high": 82.7699966430664,
+      "high": 83,
       "low": 81.93000030517578,
-      "close": 82.34500122070312,
-      "volume": 144512
+      "close": 82.87000274658203,
+      "volume": 1633000
     }
   ]
 }

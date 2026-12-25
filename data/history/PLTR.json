@@ -1,7 +1,7 @@
 {
   "symbol": "PLTR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:12.864Z",
+  "updatedAt": "2026-12-25T14:50:02.605Z",
   "start": "2020-09-30",
   "end": "2026-12-24",
   "rows": [
@@ -12531,15 +12531,15 @@
       "high": 208.52999877929688,
       "low": 203.3300018310547,
       "close": 207.8300018310547,
-      "volume": 18166600
+      "volume": 18211400
     },
     {
       "date": "2026-12-24",
-      "open": 207.5800018310547,
-      "high": 209.34640502929688,
+      "open": 207.89999389648438,
+      "high": 209.5500030517578,
       "low": 206.94000244140625,
-      "close": 209.01510620117188,
-      "volume": 1216357
+      "close": 208.16000366210938,
+      "volume": 7639900
     }
   ]
 }

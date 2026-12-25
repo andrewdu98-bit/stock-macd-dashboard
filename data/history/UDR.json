@@ -1,7 +1,7 @@
 {
   "symbol": "UDR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:18.600Z",
+  "updatedAt": "2026-12-25T14:50:09.084Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 38.18000030517578,
-      "high": 38.13999938964844,
+      "high": 38.709999084472656,
       "low": 38,
-      "close": 38.08000183105469,
-      "volume": 40806
+      "close": 38.709999084472656,
+      "volume": 1697800
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "GNRC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:03.235Z",
+  "updatedAt": "2026-12-25T14:49:52.164Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 228.77999877929688,
-      "high": 235.8300018310547,
-      "low": 229.19000244140625,
-      "close": 234.56500244140625,
-      "volume": 149953
+      "high": 241.89999389648438,
+      "low": 228.72000122070312,
+      "close": 239.5500030517578,
+      "volume": 1192100
     }
   ]
 }

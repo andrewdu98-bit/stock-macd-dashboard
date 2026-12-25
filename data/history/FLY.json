@@ -1,7 +1,7 @@
 {
   "symbol": "FLY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:02.097Z",
+  "updatedAt": "2026-12-25T14:49:50.804Z",
   "start": "2025-08-07",
   "end": "2026-12-24",
   "rows": [
@@ -2793,9 +2793,9 @@
       "date": "2026-12-24",
       "open": 20.25,
       "high": 20.489999771118164,
-      "low": 20.100099563598633,
-      "close": 20.239999771118164,
-      "volume": 128275
+      "low": 19.780000686645508,
+      "close": 19.969999313354492,
+      "volume": 1097800
     }
   ]
 }

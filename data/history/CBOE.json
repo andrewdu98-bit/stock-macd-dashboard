@@ -1,7 +1,7 @@
 {
   "symbol": "CBOE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:55.676Z",
+  "updatedAt": "2026-12-25T14:49:43.909Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 372.6199951171875,
-      "high": 375.06500244140625,
-      "low": 371.8900146484375,
-      "close": 374.45001220703125,
-      "volume": 11390
+      "high": 375.07000732421875,
+      "low": 371.5,
+      "close": 373.3699951171875,
+      "volume": 417900
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "MELI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:08.749Z",
+  "updatedAt": "2026-12-25T14:49:58.115Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 1525.0400390625,
+      "open": 1517.510009765625,
       "high": 1540.75,
-      "low": 1523.300048828125,
-      "close": 1533.4150390625,
-      "volume": 18592
+      "low": 1517.510009765625,
+      "close": 1529.800048828125,
+      "volume": 158900
     }
   ]
 }

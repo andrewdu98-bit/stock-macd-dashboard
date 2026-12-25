@@ -1,7 +1,7 @@
 {
   "symbol": "BAX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:54.112Z",
+  "updatedAt": "2026-12-25T14:49:42.158Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 26.5,
-      "high": 26.66990089416504,
+      "high": 26.709999084472656,
       "low": 26.350000381469727,
-      "close": 26.610000610351562,
-      "volume": 241299
+      "close": 26.43000030517578,
+      "volume": 2001000
     }
   ]
 }

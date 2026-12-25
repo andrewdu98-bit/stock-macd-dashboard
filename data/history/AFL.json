@@ -1,7 +1,7 @@
 {
   "symbol": "AFL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:51.662Z",
+  "updatedAt": "2026-12-25T14:49:39.531Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 115.8499984741211,
-      "high": 116.12999725341797,
+      "high": 116.87000274658203,
       "low": 115.5,
-      "close": 116.11000061035156,
-      "volume": 98625
+      "close": 116.30000305175781,
+      "volume": 1252600
     }
   ]
 }

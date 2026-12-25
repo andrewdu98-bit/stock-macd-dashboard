@@ -1,7 +1,7 @@
 {
   "symbol": "IGV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:21.559Z",
+  "updatedAt": "2026-12-25T14:50:12.361Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 104.02999877929688,
-      "high": 105.12000274658203,
-      "low": 104.09500122070312,
-      "close": 104.74500274658203,
-      "volume": 244742
+      "high": 105.13999938964844,
+      "low": 104.02999877929688,
+      "close": 104.87000274658203,
+      "volume": 1924800
     }
   ]
 }

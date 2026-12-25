@@ -1,7 +1,7 @@
 {
   "symbol": "SMH",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:21.848Z",
+  "updatedAt": "2026-12-25T14:50:12.717Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 453.0299987792969,
       "low": 436.8800048828125,
       "close": 451.67999267578125,
-      "volume": 6752300
+      "volume": 6959500
     },
     {
       "date": "2026-12-24",
-      "open": 450,
-      "high": 453.2597961425781,
-      "low": 448.739990234375,
-      "close": 452.70001220703125,
-      "volume": 431355
+      "open": 450.0400085449219,
+      "high": 454.3699951171875,
+      "low": 445.67999267578125,
+      "close": 448.6499938964844,
+      "volume": 4497700
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "MSCI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:09.692Z",
+  "updatedAt": "2026-12-25T14:49:59.097Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 645.22998046875,
-      "high": 648.739990234375,
-      "low": 643.4500122070312,
-      "close": 643.2319946289062,
-      "volume": 7559
+      "high": 654.0499877929688,
+      "low": 643.22998046875,
+      "close": 654.0499877929688,
+      "volume": 111000
     }
   ]
 }

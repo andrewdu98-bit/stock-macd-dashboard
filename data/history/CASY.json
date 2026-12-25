@@ -1,7 +1,7 @@
 {
   "symbol": "CASY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:55.575Z",
+  "updatedAt": "2026-12-25T14:49:43.721Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 789.5800170898438,
-      "high": 794.2855834960938,
-      "low": 786.451416015625,
-      "close": 794.010009765625,
-      "volume": 5681
+      "high": 794.2899780273438,
+      "low": 779.8800048828125,
+      "close": 783.72998046875,
+      "volume": 200100
     }
   ]
 }

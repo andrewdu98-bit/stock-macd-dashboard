@@ -1,7 +1,7 @@
 {
   "symbol": "ITW",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:05.854Z",
+  "updatedAt": "2026-12-25T14:49:54.919Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 279.8800048828125,
-      "high": 279.95001220703125,
-      "low": 279.04998779296875,
-      "close": 279.625,
-      "volume": 11607
+      "high": 281.8699951171875,
+      "low": 278.8500061035156,
+      "close": 281.1099853515625,
+      "volume": 304900
     }
   ]
 }

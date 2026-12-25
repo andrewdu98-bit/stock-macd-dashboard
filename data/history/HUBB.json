@@ -1,7 +1,7 @@
 {
   "symbol": "HUBB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:04.698Z",
+  "updatedAt": "2026-12-25T14:49:53.599Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 443.0400085449219,
       "low": 432.0299987792969,
       "close": 443.0299987792969,
-      "volume": 326672
+      "volume": 327185
     },
     {
       "date": "2026-12-24",
       "open": 443.32000732421875,
-      "high": 445.5799865722656,
-      "low": 442.2250061035156,
-      "close": 445.3550109863281,
-      "volume": 6030
+      "high": 447.3569030761719,
+      "low": 442.1400146484375,
+      "close": 444.82000732421875,
+      "volume": 106628
     }
   ]
 }

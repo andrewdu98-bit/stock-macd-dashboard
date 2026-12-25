@@ -1,7 +1,7 @@
 {
   "symbol": "APO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:52.950Z",
+  "updatedAt": "2026-12-25T14:49:40.956Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 116.37999725341797,
-      "high": 117.06950378417969,
+      "high": 117.26000213623047,
       "low": 115.73999786376953,
-      "close": 116.8156967163086,
-      "volume": 134346
+      "close": 116.70999908447266,
+      "volume": 1005300
     }
   ]
 }

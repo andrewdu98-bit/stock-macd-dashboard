@@ -1,7 +1,7 @@
 {
   "symbol": "AIG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:51.670Z",
+  "updatedAt": "2026-12-25T14:49:39.559Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 76.7300033569336,
-      "high": 77.08999633789062,
+      "high": 77.47000122070312,
       "low": 76.66000366210938,
-      "close": 76.97000122070312,
-      "volume": 66450
+      "close": 77.43000030517578,
+      "volume": 1037200
     }
   ]
 }

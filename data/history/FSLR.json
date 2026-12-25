@@ -1,7 +1,7 @@
 {
   "symbol": "FSLR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:02.383Z",
+  "updatedAt": "2026-12-25T14:49:51.146Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-24",
       "open": 150.7100067138672,
-      "high": 151.5491943359375,
-      "low": 149.63499450683594,
-      "close": 150.42999267578125,
-      "volume": 59589
+      "high": 151.94000244140625,
+      "low": 148.9199981689453,
+      "close": 149.77999877929688,
+      "volume": 986300
     }
   ]
 }

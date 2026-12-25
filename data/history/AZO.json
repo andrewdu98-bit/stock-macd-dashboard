@@ -1,7 +1,7 @@
 {
   "symbol": "AZO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:53.852Z",
+  "updatedAt": "2026-12-25T14:49:41.877Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 2986.830078125,
-      "high": 2997.27001953125,
+      "high": 3055.669921875,
       "low": 2972.989990234375,
-      "close": 2992.260009765625,
-      "volume": 3009
+      "close": 3055.06005859375,
+      "volume": 81300
     }
   ]
 }

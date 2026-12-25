@@ -1,7 +1,7 @@
 {
   "symbol": "AIZ",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:51.711Z",
+  "updatedAt": "2026-12-25T14:49:39.564Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-24",
       "open": 304.8599853515625,
-      "high": 306.10150146484375,
-      "low": 304.510009765625,
-      "close": 304.9200134277344,
-      "volume": 3204
+      "high": 306.1000061035156,
+      "low": 303.75,
+      "close": 305.4100036621094,
+      "volume": 90600
     }
   ]
 }

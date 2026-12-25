@@ -1,7 +1,7 @@
 {
   "symbol": "ZBRA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:21.270Z",
+  "updatedAt": "2026-12-25T14:50:12.039Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20081,9 +20081,9 @@
       "date": "2026-12-24",
       "open": 326.1499938964844,
       "high": 332,
-      "low": 325.9800109863281,
-      "close": 327.3399963378906,
-      "volume": 6603
+      "low": 324.54998779296875,
+      "close": 325.9200134277344,
+      "volume": 97300
     }
   ]
 }

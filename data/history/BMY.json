@@ -1,7 +1,7 @@
 {
   "symbol": "BMY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:54.838Z",
+  "updatedAt": "2026-12-25T14:49:42.912Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 56.20000076293945,
-      "high": 56.24250030517578,
-      "low": 56.02000045776367,
-      "close": 56.03499984741211,
-      "volume": 213681
+      "high": 56.560001373291016,
+      "low": 55.95000076293945,
+      "close": 56.529998779296875,
+      "volume": 5240800
     }
   ]
 }

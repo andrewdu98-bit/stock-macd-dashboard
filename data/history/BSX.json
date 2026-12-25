@@ -1,7 +1,7 @@
 {
   "symbol": "BSX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:55.110Z",
+  "updatedAt": "2026-12-25T14:49:43.268Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 46.72999954223633,
-      "high": 46.84000015258789,
-      "low": 46.55500030517578,
-      "close": 46.560001373291016,
-      "volume": 332502
+      "high": 47.13999938964844,
+      "low": 46.54999923706055,
+      "close": 47.04999923706055,
+      "volume": 4609700
     }
   ]
 }

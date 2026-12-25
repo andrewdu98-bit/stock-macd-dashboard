@@ -1,7 +1,7 @@
 {
   "symbol": "IRM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:05.710Z",
+  "updatedAt": "2026-12-25T14:49:54.707Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 115.41999816894531,
-      "high": 115.55000305175781,
-      "low": 114.51010131835938,
-      "close": 115.2300033569336,
-      "volume": 39157
+      "high": 116.30999755859375,
+      "low": 114.51000213623047,
+      "close": 115.55999755859375,
+      "volume": 867800
     }
   ]
 }

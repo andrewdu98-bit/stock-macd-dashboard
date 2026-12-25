@@ -1,7 +1,7 @@
 {
   "symbol": "IVZ",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:05.923Z",
+  "updatedAt": "2026-12-25T14:49:54.980Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 28.229999542236328,
-      "high": 28.260000228881836,
+      "high": 28.420000076293945,
       "low": 28.020000457763672,
-      "close": 28.25,
-      "volume": 56239
+      "close": 28.299999237060547,
+      "volume": 2835400
     }
   ]
 }

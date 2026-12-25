@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:47:22.021Z",
+  "generatedAt": "2026-12-25T14:50:12.879Z",
   "lookbackYears": 10,
   "count": 583,
   "ok": 578,
@@ -684,8 +684,8 @@
       "ok": true,
       "file": "data/history/BTC-USD.json",
       "rows": 3652,
-      "start": "2016-12-25",
-      "end": "2026-12-24"
+      "start": "2016-12-26",
+      "end": "2026-12-25"
     },
     {
       "symbol": "BX",

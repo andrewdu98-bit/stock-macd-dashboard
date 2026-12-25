@@ -1,7 +1,7 @@
 {
   "symbol": "MCK",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:08.551Z",
+  "updatedAt": "2026-12-25T14:49:57.896Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 1087.1300048828125,
-      "high": 1091.5999755859375,
+      "high": 1094.2099609375,
       "low": 1084.93994140625,
-      "close": 1088,
-      "volume": 6996
+      "close": 1092.8599853515625,
+      "volume": 114600
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "DUK",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:59.615Z",
+  "updatedAt": "2026-12-25T14:49:48.031Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-24",
       "open": 127.97000122070312,
-      "high": 127.9800033569336,
+      "high": 129.27999877929688,
       "low": 127.58999633789062,
-      "close": 127.78500366210938,
-      "volume": 50408
+      "close": 129.13999938964844,
+      "volume": 1570500
     }
   ]
 }

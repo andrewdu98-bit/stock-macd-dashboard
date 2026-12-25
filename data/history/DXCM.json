@@ -1,7 +1,7 @@
 {
   "symbol": "DXCM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:59.688Z",
+  "updatedAt": "2026-12-25T14:49:48.237Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 80.55999755859375,
-      "high": 81.1449966430664,
-      "low": 80.27999877929688,
-      "close": 80.9800033569336,
-      "volume": 51449
+      "open": 80.27999877929688,
+      "high": 81.94999694824219,
+      "low": 80.25,
+      "close": 81.62000274658203,
+      "volume": 1535200
     }
   ]
 }

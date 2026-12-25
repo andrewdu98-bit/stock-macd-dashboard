@@ -1,7 +1,7 @@
 {
   "symbol": "AOS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:52.745Z",
+  "updatedAt": "2026-12-25T14:49:40.725Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 61.439998626708984,
-      "high": 61.595001220703125,
-      "low": 61.369998931884766,
-      "close": 61.44329833984375,
-      "volume": 13691
+      "high": 61.90999984741211,
+      "low": 61.27000045776367,
+      "close": 61.63999938964844,
+      "volume": 380800
     }
   ]
 }

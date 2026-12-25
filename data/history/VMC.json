@@ -1,7 +1,7 @@
 {
   "symbol": "VMC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:19.462Z",
+  "updatedAt": "2026-12-25T14:50:10.131Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 285,
-      "high": 286.9200134277344,
-      "low": 283.19500732421875,
-      "close": 283.489990234375,
-      "volume": 10091
+      "high": 288.2200012207031,
+      "low": 283.20001220703125,
+      "close": 286.239990234375,
+      "volume": 446400
     }
   ]
 }

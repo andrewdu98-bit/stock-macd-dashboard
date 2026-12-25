@@ -1,7 +1,7 @@
 {
   "symbol": "AEE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:46:51.452Z",
+  "updatedAt": "2026-12-25T14:49:39.320Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 108.8499984741211,
-      "high": 108.75,
-      "low": 108.55500030517578,
-      "close": 108.70500183105469,
-      "volume": 13315
+      "high": 109.80000305175781,
+      "low": 108.41000366210938,
+      "close": 109.7300033569336,
+      "volume": 775400
     }
   ]
 }

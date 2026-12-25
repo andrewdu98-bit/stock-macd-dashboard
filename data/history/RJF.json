@@ -1,7 +1,7 @@
 {
   "symbol": "RJF",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-24T14:47:14.371Z",
+  "updatedAt": "2026-12-25T14:50:04.343Z",
   "start": "2016-12-27",
   "end": "2026-12-24",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-24",
       "open": 154.6199951171875,
-      "high": 154.86000061035156,
+      "high": 155.11000061035156,
       "low": 153.5800018310547,
-      "close": 154.2449951171875,
-      "volume": 17887
+      "close": 154.8800048828125,
+      "volume": 271100
     }
   ]
 }
