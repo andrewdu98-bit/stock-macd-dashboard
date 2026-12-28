@@ -1,9 +1,9 @@
 {
   "symbol": "CTVA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:46.555Z",
+  "updatedAt": "2026-12-28T14:47:13.728Z",
   "start": "2019-05-24",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2019-05-24",
@@ -15252,6 +15252,14 @@
       "low": 7.550000190734863,
       "close": 7.730000019073486,
       "volume": 6724200
+    },
+    {
+      "date": "2026-12-28",
+      "open": 7.71999979019165,
+      "high": 7.760000228881836,
+      "low": 7.670000076293945,
+      "close": 7.684999942779541,
+      "volume": 1044394
     }
   ]
 }

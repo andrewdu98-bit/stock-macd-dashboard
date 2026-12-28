@@ -1,9 +1,9 @@
 {
   "symbol": "INVH",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:54.461Z",
+  "updatedAt": "2026-12-28T14:47:20.957Z",
   "start": "2017-02-01",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2017-02-01",
@@ -19900,6 +19900,14 @@
       "low": 27.735000610351562,
       "close": 28.290000915527344,
       "volume": 1754500
+    },
+    {
+      "date": "2026-12-28",
+      "open": 28.219999313354492,
+      "high": 28.360000610351562,
+      "low": 28.219999313354492,
+      "close": 28.31999969482422,
+      "volume": 90292
     }
   ]
 }

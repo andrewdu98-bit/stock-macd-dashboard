@@ -1,9 +1,9 @@
 {
   "symbol": "GTLB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:52.557Z",
+  "updatedAt": "2026-12-28T14:47:19.110Z",
   "start": "2021-10-14",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2021-10-14",
@@ -10444,6 +10444,14 @@
       "low": 52.654998779296875,
       "close": 53.0099983215332,
       "volume": 1242600
+    },
+    {
+      "date": "2026-12-28",
+      "open": 52.709999084472656,
+      "high": 52.79999923706055,
+      "low": 51.86000061035156,
+      "close": 52.29999923706055,
+      "volume": 90808
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "symbol": "IONQ",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:54.485Z",
+  "updatedAt": "2026-12-28T14:47:20.963Z",
   "start": "2021-01-04",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2021-01-04",
@@ -12020,6 +12020,14 @@
       "low": 30.534000396728516,
       "close": 31.020000457763672,
       "volume": 11198300
+    },
+    {
+      "date": "2026-12-28",
+      "open": 30,
+      "high": 30.579999923706055,
+      "low": 29.360000610351562,
+      "close": 29.440000534057617,
+      "volume": 4852105
     }
   ]
 }

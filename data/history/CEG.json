@@ -1,9 +1,9 @@
 {
   "symbol": "CEG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:44.286Z",
+  "updatedAt": "2026-12-28T14:47:11.702Z",
   "start": "2022-01-19",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2022-01-19",
@@ -9916,6 +9916,14 @@
       "low": 280.0299987792969,
       "close": 280.6549987792969,
       "volume": 955500
+    },
+    {
+      "date": "2026-12-28",
+      "open": 279.1000061035156,
+      "high": 280,
+      "low": 277,
+      "close": 277,
+      "volume": 108875
     }
   ]
 }

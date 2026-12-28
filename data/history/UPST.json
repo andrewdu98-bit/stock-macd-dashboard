@@ -1,9 +1,9 @@
 {
   "symbol": "UPST",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:50:09.428Z",
+  "updatedAt": "2026-12-28T14:47:34.285Z",
   "start": "2020-12-16",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2020-12-16",
@@ -12108,6 +12108,14 @@
       "low": 18.21500015258789,
       "close": 18.3799991607666,
       "volume": 2249300
+    },
+    {
+      "date": "2026-12-28",
+      "open": 17.989999771118164,
+      "high": 18.34000015258789,
+      "low": 17.940000534057617,
+      "close": 17.940000534057617,
+      "volume": 358862
     }
   ]
 }

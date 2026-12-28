@@ -1,9 +1,9 @@
 {
   "symbol": "MRNA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:58.858Z",
+  "updatedAt": "2026-12-28T14:47:24.967Z",
   "start": "2018-12-07",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2018-12-07",
@@ -16188,6 +16188,14 @@
       "low": 244.42999267578125,
       "close": 250.86000061035156,
       "volume": 4088900
+    },
+    {
+      "date": "2026-12-28",
+      "open": 242.25,
+      "high": 242.2550048828125,
+      "low": 232.0601043701172,
+      "close": 234.8000030517578,
+      "volume": 1380436
     }
   ]
 }

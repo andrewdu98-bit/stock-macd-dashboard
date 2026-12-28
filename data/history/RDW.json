@@ -1,9 +1,9 @@
 {
   "symbol": "RDW",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:50:04.021Z",
+  "updatedAt": "2026-12-28T14:47:29.482Z",
   "start": "2021-01-14",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2021-01-14",
@@ -11956,6 +11956,14 @@
       "low": 6.159999847412109,
       "close": 6.320000171661377,
       "volume": 6195300
+    },
+    {
+      "date": "2026-12-28",
+      "open": 6.159999847412109,
+      "high": 6.25,
+      "low": 6.059999942779541,
+      "close": 6.150000095367432,
+      "volume": 1527498
     }
   ]
 }

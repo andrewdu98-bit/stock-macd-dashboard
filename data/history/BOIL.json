@@ -1,26 +1,10 @@
 {
   "symbol": "BOIL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:43.060Z",
-  "start": "2016-12-27",
-  "end": "2026-12-24",
+  "updatedAt": "2026-12-28T14:47:10.516Z",
+  "start": "2016-12-29",
+  "end": "2026-12-28",
   "rows": [
-    {
-      "date": "2016-12-27",
-      "open": 187100,
-      "high": 192800,
-      "low": 185400,
-      "close": 188200,
-      "volume": 29
-    },
-    {
-      "date": "2016-12-28",
-      "open": 188400,
-      "high": 203400,
-      "low": 187800,
-      "close": 199400,
-      "volume": 15
-    },
     {
       "date": "2016-12-29",
       "open": 196600,
@@ -20108,6 +20092,14 @@
       "low": 17.299999237060547,
       "close": 17.709999084472656,
       "volume": 2216200
+    },
+    {
+      "date": "2026-12-28",
+      "open": 15.8100004196167,
+      "high": 15.975000381469727,
+      "low": 15.713399887084961,
+      "close": 15.819999694824219,
+      "volume": 5877067
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "symbol": "NBIS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:59.649Z",
+  "updatedAt": "2026-12-28T14:47:25.635Z",
   "start": "2024-10-21",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2024-10-21",
@@ -4380,6 +4380,14 @@
       "low": 94.5199966430664,
       "close": 95.16999816894531,
       "volume": 7140500
+    },
+    {
+      "date": "2026-12-28",
+      "open": 91.5979995727539,
+      "high": 93.71990203857422,
+      "low": 91.05059814453125,
+      "close": 91.1886978149414,
+      "volume": 2751179
     }
   ]
 }

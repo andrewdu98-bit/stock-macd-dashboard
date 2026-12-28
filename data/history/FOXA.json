@@ -1,9 +1,9 @@
 {
   "symbol": "FOXA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-25T14:49:51.012Z",
+  "updatedAt": "2026-12-28T14:47:17.697Z",
   "start": "2019-03-12",
-  "end": "2026-12-24",
+  "end": "2026-12-28",
   "rows": [
     {
       "date": "2019-03-12",
@@ -15668,6 +15668,14 @@
       "low": 72.79000091552734,
       "close": 74.12999725341797,
       "volume": 1337000
+    },
+    {
+      "date": "2026-12-28",
+      "open": 74.12999725341797,
+      "high": 74.4000015258789,
+      "low": 73.94999694824219,
+      "close": 74.04499816894531,
+      "volume": 99350
     }
   ]
 }
