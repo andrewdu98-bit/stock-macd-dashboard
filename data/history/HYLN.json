@@ -1,9 +1,9 @@
 {
   "symbol": "HYLN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-28T14:47:20.393Z",
+  "updatedAt": "2026-12-29T14:46:53.724Z",
   "start": "2020-01-02",
-  "end": "2026-12-28",
+  "end": "2026-12-29",
   "rows": [
     {
       "date": "2020-01-02",
@@ -14049,9 +14049,17 @@
       "date": "2026-12-28",
       "open": 1.9700000286102295,
       "high": 2,
+      "low": 1.9199999570846558,
+      "close": 2,
+      "volume": 1090500
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1.9500000476837158,
+      "high": 2.069999933242798,
       "low": 1.9500000476837158,
-      "close": 1.999899983406067,
-      "volume": 129406
+      "close": 2.0199999809265137,
+      "volume": 46585
     }
   ]
 }

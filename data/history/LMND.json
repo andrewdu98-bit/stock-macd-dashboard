@@ -1,9 +1,9 @@
 {
   "symbol": "LMND",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-28T14:47:23.052Z",
+  "updatedAt": "2026-12-29T14:46:57.043Z",
   "start": "2020-07-02",
-  "end": "2026-12-28",
+  "end": "2026-12-29",
   "rows": [
     {
       "date": "2020-07-02",
@@ -13040,10 +13040,18 @@
     {
       "date": "2026-12-28",
       "open": 42.779998779296875,
+      "high": 44.709999084472656,
+      "low": 42.68000030517578,
+      "close": 43.75,
+      "volume": 1069100
+    },
+    {
+      "date": "2026-12-29",
+      "open": 43.70000076293945,
       "high": 44,
-      "low": 42.68009948730469,
-      "close": 43.77000045776367,
-      "volume": 87371
+      "low": 43.22999954223633,
+      "close": 43.35499954223633,
+      "volume": 45845
     }
   ]
 }
