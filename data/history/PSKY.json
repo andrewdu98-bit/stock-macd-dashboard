@@ -1,7 +1,7 @@
 {
   "symbol": "PSKY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:42.418Z",
+  "updatedAt": "2026-12-31T14:47:06.233Z",
   "start": "2017-01-03",
   "end": "2026-10-26",
   "rows": [

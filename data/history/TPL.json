@@ -1,9 +1,9 @@
 {
   "symbol": "TPL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:46.926Z",
+  "updatedAt": "2026-12-31T14:47:10.996Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20098,8 +20098,16 @@
       "open": 279.44000244140625,
       "high": 282.69000244140625,
       "low": 278,
-      "close": 278.7099914550781,
-      "volume": 17997
+      "close": 280.57000732421875,
+      "volume": 363300
+    },
+    {
+      "date": "2026-12-31",
+      "open": 280.989990234375,
+      "high": 281.45001220703125,
+      "low": 280.43670654296875,
+      "close": 280.75,
+      "volume": 8914
     }
   ]
 }

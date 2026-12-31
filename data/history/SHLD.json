@@ -1,9 +1,9 @@
 {
   "symbol": "SHLD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:44.362Z",
+  "updatedAt": "2026-12-31T14:47:08.299Z",
   "start": "2023-09-14",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2023-09-14",
@@ -6616,10 +6616,18 @@
     {
       "date": "2026-12-30",
       "open": 65.83000183105469,
-      "high": 66.44499969482422,
+      "high": 66.5,
       "low": 65.68000030517578,
-      "close": 66.44499969482422,
-      "volume": 141869
+      "close": 66.2699966430664,
+      "volume": 661700
+    },
+    {
+      "date": "2026-12-31",
+      "open": 66.23999786376953,
+      "high": 66.36900329589844,
+      "low": 65.90910339355469,
+      "close": 65.91069793701172,
+      "volume": 30991
     }
   ]
 }

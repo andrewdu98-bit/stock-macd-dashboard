@@ -1,9 +1,9 @@
 {
   "symbol": "JNJ",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:34.283Z",
+  "updatedAt": "2026-12-31T14:46:58.049Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20097,9 +20097,17 @@
       "date": "2026-12-30",
       "open": 259.5,
       "high": 261.4599914550781,
-      "low": 259.25,
-      "close": 259.7200012207031,
-      "volume": 172101
+      "low": 257.8399963378906,
+      "close": 257.92999267578125,
+      "volume": 3736600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 257.54998779296875,
+      "high": 257.8399963378906,
+      "low": 256.8999938964844,
+      "close": 257.7875061035156,
+      "volume": 150992
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "symbol": "UPS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:48.445Z",
+  "updatedAt": "2026-12-31T14:47:12.630Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20089,9 +20089,17 @@
       "date": "2026-12-30",
       "open": 116,
       "high": 116,
-      "low": 115.5999984741211,
-      "close": 115.68499755859375,
-      "volume": 100660
+      "low": 114.08000183105469,
+      "close": 114.44999694824219,
+      "volume": 2963600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 114.01000213623047,
+      "high": 114.4000015258789,
+      "low": 113.65660095214844,
+      "close": 114.04000091552734,
+      "volume": 115040
     }
   ]
 }

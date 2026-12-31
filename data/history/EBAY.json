@@ -1,9 +1,9 @@
 {
   "symbol": "EBAY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:26.954Z",
+  "updatedAt": "2026-12-31T14:46:50.831Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20089,9 +20089,17 @@
       "date": "2026-12-30",
       "open": 98.58999633789062,
       "high": 98.58999633789062,
-      "low": 98,
-      "close": 98.33000183105469,
-      "volume": 132103
+      "low": 95.0999984741211,
+      "close": 95.33999633789062,
+      "volume": 3402000
+    },
+    {
+      "date": "2026-12-31",
+      "open": 95.3499984741211,
+      "high": 95.36000061035156,
+      "low": 94.7300033569336,
+      "close": 95.3499984741211,
+      "volume": 173154
     }
   ]
 }

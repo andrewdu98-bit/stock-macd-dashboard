@@ -1,9 +1,9 @@
 {
   "symbol": "NUE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:39.708Z",
+  "updatedAt": "2026-12-31T14:47:03.485Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20097,9 +20097,17 @@
       "date": "2026-12-30",
       "open": 283.70001220703125,
       "high": 284,
-      "low": 282,
-      "close": 282.8550109863281,
-      "volume": 38644
+      "low": 276.5400085449219,
+      "close": 278.1499938964844,
+      "volume": 763300
+    },
+    {
+      "date": "2026-12-31",
+      "open": 278.0400085449219,
+      "high": 278.9898986816406,
+      "low": 275.4200134277344,
+      "close": 275.8699951171875,
+      "volume": 28013
     }
   ]
 }

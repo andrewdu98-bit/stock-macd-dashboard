@@ -1,9 +1,9 @@
 {
   "symbol": "ERIE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:27.950Z",
+  "updatedAt": "2026-12-31T14:46:51.653Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20096,10 +20096,18 @@
     {
       "date": "2026-12-30",
       "open": 254.44000244140625,
-      "high": 254.47999572753906,
-      "low": 253.30999755859375,
-      "close": 254.47999572753906,
-      "volume": 6582
+      "high": 254.9600067138672,
+      "low": 251.75,
+      "close": 252.8699951171875,
+      "volume": 82800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
     }
   ]
 }

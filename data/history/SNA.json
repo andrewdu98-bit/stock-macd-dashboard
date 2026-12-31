@@ -1,9 +1,9 @@
 {
   "symbol": "SNA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:44.781Z",
+  "updatedAt": "2026-12-31T14:47:08.708Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20073,9 +20073,17 @@
       "date": "2026-12-30",
       "open": 352.45001220703125,
       "high": 353.1700134277344,
-      "low": 351.4200134277344,
-      "close": 353,
-      "volume": 5217
+      "low": 347.260009765625,
+      "close": 348.1499938964844,
+      "volume": 208700
+    },
+    {
+      "date": "2026-12-31",
+      "open": 347.1499938964844,
+      "high": 346.8599853515625,
+      "low": 344.0299987792969,
+      "close": 344.7850036621094,
+      "volume": 6665
     }
   ]
 }

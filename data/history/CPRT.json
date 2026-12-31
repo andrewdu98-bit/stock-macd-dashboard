@@ -1,9 +1,9 @@
 {
   "symbol": "CPRT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:24.260Z",
+  "updatedAt": "2026-12-31T14:46:48.279Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20097,9 +20097,17 @@
       "date": "2026-12-30",
       "open": 34,
       "high": 34.13999938964844,
-      "low": 33.970001220703125,
-      "close": 34,
-      "volume": 269111
+      "low": 33.619998931884766,
+      "close": 33.65999984741211,
+      "volume": 10637200
+    },
+    {
+      "date": "2026-12-31",
+      "open": 33.5099983215332,
+      "high": 33.775001525878906,
+      "low": 33.459999084472656,
+      "close": 33.77000045776367,
+      "volume": 688273
     }
   ]
 }

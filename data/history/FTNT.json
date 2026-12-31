@@ -1,9 +1,9 @@
 {
   "symbol": "FTNT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:29.937Z",
+  "updatedAt": "2026-12-31T14:46:53.833Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20095,11 +20095,19 @@
     },
     {
       "date": "2026-12-30",
-      "open": 212.0019989013672,
-      "high": 216.25999450683594,
-      "low": 211.3000030517578,
-      "close": 216.0050048828125,
-      "volume": 759263
+      "open": 212.25,
+      "high": 219,
+      "low": 211,
+      "close": 214.82000732421875,
+      "volume": 5417000
+    },
+    {
+      "date": "2026-12-31",
+      "open": 215,
+      "high": 216.85000610351562,
+      "low": 213.13999938964844,
+      "close": 216.81500244140625,
+      "volume": 371436
     }
   ]
 }

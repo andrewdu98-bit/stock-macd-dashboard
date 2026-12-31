@@ -1,9 +1,9 @@
 {
   "symbol": "GPC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-30T14:48:31.059Z",
+  "updatedAt": "2026-12-31T14:46:54.960Z",
   "start": "2017-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "rows": [
     {
       "date": "2017-01-03",
@@ -20073,9 +20073,17 @@
       "date": "2026-12-30",
       "open": 117.91999816894531,
       "high": 118.5,
-      "low": 117.79499816894531,
-      "close": 117.9000015258789,
-      "volume": 27665
+      "low": 117.08000183105469,
+      "close": 118.05999755859375,
+      "volume": 861500
+    },
+    {
+      "date": "2026-12-31",
+      "open": 117.5,
+      "high": 117.76000213623047,
+      "low": 116.58000183105469,
+      "close": 117.81999969482422,
+      "volume": 25242
     }
   ]
 }
