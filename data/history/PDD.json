@@ -1,7 +1,7 @@
 {
   "symbol": "PDD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:04.793Z",
+  "updatedAt": "2027-01-01T14:51:50.043Z",
   "start": "2018-07-26",
   "end": "2026-12-31",
   "rows": [
@@ -16955,15 +16955,15 @@
       "high": 88.12999725341797,
       "low": 85.94999694824219,
       "close": 86.0199966430664,
-      "volume": 4980300
+      "volume": 4993000
     },
     {
       "date": "2026-12-31",
-      "open": 85.74500274658203,
+      "open": 85.80999755859375,
       "high": 86.5999984741211,
-      "low": 85.74500274658203,
-      "close": 86.0999984741211,
-      "volume": 436964
+      "low": 85.75,
+      "close": 86.4800033569336,
+      "volume": 3017100
     }
   ]
 }

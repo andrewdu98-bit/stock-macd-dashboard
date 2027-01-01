@@ -1,7 +1,7 @@
 {
   "symbol": "SPY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:09.277Z",
+  "updatedAt": "2027-01-01T14:51:54.103Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 736.97998046875,
       "low": 726.9299926757812,
       "close": 729.6099853515625,
-      "volume": 50372100
+      "volume": 50433300
     },
     {
       "date": "2026-12-31",
       "open": 728.2999877929688,
-      "high": 729.1798706054688,
-      "low": 724.8099975585938,
-      "close": 726.07177734375,
-      "volume": 3255502
+      "high": 729.1799926757812,
+      "low": 718.7100219726562,
+      "close": 723.4099731445312,
+      "volume": 65456400
     }
   ]
 }

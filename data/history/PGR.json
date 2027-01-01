@@ -1,7 +1,7 @@
 {
   "symbol": "PGR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:05.181Z",
+  "updatedAt": "2027-01-01T14:51:50.406Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 230.50999450683594,
-      "high": 231.44309997558594,
-      "low": 229.8300018310547,
-      "close": 231.36500549316406,
-      "volume": 29946
+      "high": 231.44000244140625,
+      "low": 229.4199981689453,
+      "close": 230.17999267578125,
+      "volume": 1603900
     }
   ]
 }

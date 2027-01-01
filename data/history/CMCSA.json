@@ -1,7 +1,7 @@
 {
   "symbol": "CMCSA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:47.297Z",
+  "updatedAt": "2027-01-01T14:51:33.596Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 27.260000228881836,
-      "high": 27.31999969482422,
-      "low": 27.165000915527344,
-      "close": 27.235000610351562,
-      "volume": 713939
+      "open": 27.25,
+      "high": 27.360000610351562,
+      "low": 27.049999237060547,
+      "close": 27.280000686645508,
+      "volume": 16642400
     }
   ]
 }

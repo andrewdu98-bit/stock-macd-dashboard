@@ -1,7 +1,7 @@
 {
   "symbol": "BIIB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:44.774Z",
+  "updatedAt": "2027-01-01T14:51:31.277Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20079,11 +20079,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 303.20001220703125,
+      "open": 302.9700012207031,
       "high": 303.989990234375,
-      "low": 302.07000732421875,
-      "close": 303.3653869628906,
-      "volume": 19953
+      "low": 299.9599914550781,
+      "close": 302.69000244140625,
+      "volume": 559300
     }
   ]
 }

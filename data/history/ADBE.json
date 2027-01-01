@@ -1,7 +1,7 @@
 {
   "symbol": "ADBE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:41.177Z",
+  "updatedAt": "2027-01-01T14:51:27.864Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 201.39999389648438,
-      "high": 202.11000061035156,
-      "low": 200.31300354003906,
-      "close": 201.0800018310547,
-      "volume": 150603
+      "open": 201.42999267578125,
+      "high": 202.8800048828125,
+      "low": 199.61000061035156,
+      "close": 202.1999969482422,
+      "volume": 3514500
     }
   ]
 }

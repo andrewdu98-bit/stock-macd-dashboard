@@ -1,7 +1,7 @@
 {
   "symbol": "SKHY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:15.484Z",
+  "updatedAt": "2027-01-01T14:51:59.806Z",
   "start": "2026-07-10",
   "end": "2026-12-31",
   "rows": [
@@ -971,15 +971,15 @@
       "high": 119.55999755859375,
       "low": 115.22000122070312,
       "close": 116.08000183105469,
-      "volume": 16383300
+      "volume": 16433600
     },
     {
       "date": "2026-12-31",
-      "open": 115.83999633789062,
+      "open": 115.7699966430664,
       "high": 116.75,
-      "low": 115.5,
-      "close": 115.83999633789062,
-      "volume": 1585866
+      "low": 114.02999877929688,
+      "close": 115.23999786376953,
+      "volume": 13929600
     }
   ]
 }

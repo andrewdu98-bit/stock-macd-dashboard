@@ -1,7 +1,7 @@
 {
   "symbol": "HPE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:55.880Z",
+  "updatedAt": "2027-01-01T14:51:41.636Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 49.47999954223633,
       "high": 49.69499969482422,
-      "low": 48.70000076293945,
-      "close": 48.98500061035156,
-      "volume": 384039
+      "low": 48.117000579833984,
+      "close": 48.689998626708984,
+      "volume": 8772500
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "SOXS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:15.909Z",
+  "updatedAt": "2027-01-01T14:52:00.219Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 40.79999923706055,
       "low": 37.09000015258789,
       "close": 39.849998474121094,
-      "volume": 69426500
+      "volume": 70371200
     },
     {
       "date": "2026-12-31",
       "open": 40.7599983215332,
-      "high": 41.61000061035156,
+      "high": 42.9900016784668,
       "low": 39.97999954223633,
-      "close": 41.310001373291016,
-      "volume": 20985338
+      "close": 41.849998474121094,
+      "volume": 70277600
     }
   ]
 }

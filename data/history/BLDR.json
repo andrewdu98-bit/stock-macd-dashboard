@@ -1,7 +1,7 @@
 {
   "symbol": "BLDR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:44.989Z",
+  "updatedAt": "2027-01-01T14:51:31.483Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 45.25,
       "high": 45.31999969482422,
-      "low": 44.470001220703125,
-      "close": 44.720001220703125,
-      "volume": 161264
+      "low": 44,
+      "close": 44.66999816894531,
+      "volume": 1908900
     }
   ]
 }

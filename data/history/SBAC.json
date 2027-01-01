@@ -1,7 +1,7 @@
 {
   "symbol": "SBAC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:08.154Z",
+  "updatedAt": "2027-01-01T14:51:53.051Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 183.52000427246094,
-      "high": 185.0238037109375,
-      "low": 182.97500610351562,
-      "close": 183.85499572753906,
-      "volume": 10882
+      "high": 185.02000427246094,
+      "low": 182.07000732421875,
+      "close": 183.4199981689453,
+      "volume": 427100
     }
   ]
 }

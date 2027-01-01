@@ -1,7 +1,7 @@
 {
   "symbol": "NXPI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:03.838Z",
+  "updatedAt": "2027-01-01T14:51:49.147Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 265.79998779296875,
       "high": 266.82000732421875,
-      "low": 262.79998779296875,
-      "close": 263.625,
-      "volume": 49466
+      "low": 258.79998779296875,
+      "close": 261.7799987792969,
+      "volume": 1998600
     }
   ]
 }

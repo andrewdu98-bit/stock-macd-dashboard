@@ -1,7 +1,7 @@
 {
   "symbol": "WRB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:14.542Z",
+  "updatedAt": "2027-01-01T14:51:58.906Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 74.66000366210938,
-      "high": 74.62000274658203,
+      "high": 74.66000366210938,
       "low": 74.37999725341797,
-      "close": 74.55010223388672,
-      "volume": 21699
+      "close": 74.5999984741211,
+      "volume": 803600
     }
   ]
 }

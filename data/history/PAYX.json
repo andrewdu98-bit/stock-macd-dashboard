@@ -1,7 +1,7 @@
 {
   "symbol": "PAYX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:04.629Z",
+  "updatedAt": "2027-01-01T14:51:49.881Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20095,11 +20095,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 114.19000244140625,
-      "high": 114.19000244140625,
+      "open": 114.08000183105469,
+      "high": 114.5199966430664,
       "low": 113.3499984741211,
-      "close": 113.9000015258789,
-      "volume": 35487
+      "close": 113.87999725341797,
+      "volume": 1655600
     }
   ]
 }

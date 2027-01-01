@@ -1,7 +1,7 @@
 {
   "symbol": "TXN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:11.940Z",
+  "updatedAt": "2027-01-01T14:51:56.596Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 285.06500244140625,
-      "high": 287.25,
-      "low": 284.3399963378906,
-      "close": 285,
-      "volume": 108848
+      "open": 285.07000732421875,
+      "high": 287.4800109863281,
+      "low": 280.6400146484375,
+      "close": 283.6199951171875,
+      "volume": 3625100
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "UBER",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:12.146Z",
+  "updatedAt": "2027-01-01T14:51:56.809Z",
   "start": "2019-05-10",
   "end": "2026-12-31",
   "rows": [
@@ -15371,15 +15371,15 @@
       "high": 59.099998474121094,
       "low": 58.0099983215332,
       "close": 58.27000045776367,
-      "volume": 22411900
+      "volume": 22423500
     },
     {
       "date": "2026-12-31",
       "open": 57.970001220703125,
-      "high": 58.18000030517578,
-      "low": 57.790000915527344,
-      "close": 58.0099983215332,
-      "volume": 1022526
+      "high": 58.400001525878906,
+      "low": 57.47999954223633,
+      "close": 58.369998931884766,
+      "volume": 19549000
     }
   ]
 }

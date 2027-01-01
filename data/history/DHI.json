@@ -1,7 +1,7 @@
 {
   "symbol": "DHI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:49.721Z",
+  "updatedAt": "2027-01-01T14:51:35.987Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20081,9 +20081,9 @@
       "date": "2026-12-31",
       "open": 125.76000213623047,
       "high": 126.30999755859375,
-      "low": 125.0199966430664,
-      "close": 125.3499984741211,
-      "volume": 94582
+      "low": 124.66000366210938,
+      "close": 124.83999633789062,
+      "volume": 2703600
     }
   ]
 }

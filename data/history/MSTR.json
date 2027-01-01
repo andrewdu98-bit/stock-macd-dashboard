@@ -1,7 +1,7 @@
 {
   "symbol": "MSTR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:02.172Z",
+  "updatedAt": "2027-01-01T14:51:47.502Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 65.45999908447266,
       "low": 61.7400016784668,
       "close": 62.41999816894531,
-      "volume": 25531500
+      "volume": 26625900
     },
     {
       "date": "2026-12-31",
-      "open": 66.24199676513672,
+      "open": 66.2699966430664,
       "high": 67.66999816894531,
-      "low": 66.19999694824219,
-      "close": 67.20999908447266,
-      "volume": 9132771
+      "low": 63.02000045776367,
+      "close": 64.0999984741211,
+      "volume": 41749500
     }
   ]
 }

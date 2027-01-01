@@ -1,7 +1,7 @@
 {
   "symbol": "ZTS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:15.493Z",
+  "updatedAt": "2027-01-01T14:51:59.771Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-31",
       "open": 82.25,
-      "high": 82.39700317382812,
-      "low": 81.80010223388672,
-      "close": 82.01000213623047,
-      "volume": 83701
+      "high": 82.4000015258789,
+      "low": 81.36000061035156,
+      "close": 82.13999938964844,
+      "volume": 2047500
     }
   ]
 }

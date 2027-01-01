@@ -1,7 +1,7 @@
 {
   "symbol": "AJG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:41.710Z",
+  "updatedAt": "2027-01-01T14:51:28.397Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 283.69000244140625,
-      "high": 284.5299987792969,
-      "low": 283.2250061035156,
-      "close": 284.5299987792969,
-      "volume": 8845
+      "high": 285,
+      "low": 282.760009765625,
+      "close": 282.7900085449219,
+      "volume": 1045100
     }
   ]
 }

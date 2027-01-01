@@ -1,7 +1,7 @@
 {
   "symbol": "HPQ",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:55.941Z",
+  "updatedAt": "2027-01-01T14:51:41.746Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 32,
-      "high": 32.11989974975586,
-      "low": 31.59000015258789,
-      "close": 31.639999389648438,
-      "volume": 286409
+      "high": 32.119998931884766,
+      "low": 31.489999771118164,
+      "close": 31.829999923706055,
+      "volume": 7147900
     }
   ]
 }

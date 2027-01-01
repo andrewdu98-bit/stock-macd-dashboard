@@ -1,7 +1,7 @@
 {
   "symbol": "DELL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:49.636Z",
+  "updatedAt": "2027-01-01T14:51:35.826Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 357.8299865722656,
-      "high": 363.6903991699219,
-      "low": 357.510009765625,
-      "close": 360.0799865722656,
-      "volume": 348096
+      "high": 363.8999938964844,
+      "low": 353.2799987792969,
+      "close": 357.6000061035156,
+      "volume": 3953400
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "COR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:48.035Z",
+  "updatedAt": "2027-01-01T14:51:34.296Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 364.7300109863281,
       "high": 368.54998779296875,
-      "low": 364.3949890136719,
-      "close": 365.44000244140625,
-      "volume": 11825
+      "low": 361.7300109863281,
+      "close": 363.8399963378906,
+      "volume": 655200
     }
   ]
 }

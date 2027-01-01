@@ -1,7 +1,7 @@
 {
   "symbol": "CNC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:47.555Z",
+  "updatedAt": "2027-01-01T14:51:33.890Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 64.13999938964844,
-      "high": 65.05000305175781,
-      "low": 64.097900390625,
-      "close": 64.9000015258789,
-      "volume": 100436
+      "high": 65.12000274658203,
+      "low": 63.970001220703125,
+      "close": 64.33999633789062,
+      "volume": 2307400
     }
   ]
 }

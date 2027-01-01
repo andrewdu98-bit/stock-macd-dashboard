@@ -1,7 +1,7 @@
 {
   "symbol": "MCO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:00.802Z",
+  "updatedAt": "2027-01-01T14:51:46.146Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 478.75,
-      "high": 479.3363037109375,
-      "low": 476.0899963378906,
-      "close": 478.760009765625,
-      "volume": 10350
+      "high": 479.3399963378906,
+      "low": 471.6000061035156,
+      "close": 474.3900146484375,
+      "volume": 612900
     }
   ]
 }

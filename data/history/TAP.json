@@ -1,7 +1,7 @@
 {
   "symbol": "TAP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:10.272Z",
+  "updatedAt": "2027-01-01T14:51:54.988Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 35.279998779296875,
-      "high": 35.400001525878906,
-      "low": 35.189998626708984,
-      "close": 35.22999954223633,
-      "volume": 55421
+      "high": 35.43000030517578,
+      "low": 35.130001068115234,
+      "close": 35.41999816894531,
+      "volume": 1909000
     }
   ]
 }

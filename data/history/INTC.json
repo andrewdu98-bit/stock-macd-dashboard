@@ -1,7 +1,7 @@
 {
   "symbol": "INTC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:57.077Z",
+  "updatedAt": "2027-01-01T14:51:42.695Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 58.18000030517578,
       "low": 56.20000076293945,
       "close": 56.56999969482422,
-      "volume": 55892200
+      "volume": 56014600
     },
     {
       "date": "2026-12-31",
-      "open": 56.29999923706055,
+      "open": 56.33000183105469,
       "high": 56.77000045776367,
-      "low": 55.70000076293945,
-      "close": 56.000099182128906,
-      "volume": 4766103
+      "low": 54.790000915527344,
+      "close": 55.52000045776367,
+      "volume": 57490700
     }
   ]
 }

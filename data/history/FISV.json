@@ -1,7 +1,7 @@
 {
   "symbol": "FISV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:53.157Z",
+  "updatedAt": "2027-01-01T14:51:39.168Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20097,9 +20097,9 @@
       "date": "2026-12-31",
       "open": 48.20000076293945,
       "high": 48.20000076293945,
-      "low": 47.584999084472656,
-      "close": 47.65999984741211,
-      "volume": 240158
+      "low": 47.09000015258789,
+      "close": 47.9900016784668,
+      "volume": 5505300
     }
   ]
 }

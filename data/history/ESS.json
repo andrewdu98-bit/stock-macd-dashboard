@@ -1,7 +1,7 @@
 {
   "symbol": "ESS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:51.845Z",
+  "updatedAt": "2027-01-01T14:51:37.983Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 274.6700134277344,
-      "high": 274.32000732421875,
-      "low": 273.3500061035156,
-      "close": 273.3599853515625,
-      "volume": 7028
+      "high": 274.6700134277344,
+      "low": 270.69000244140625,
+      "close": 271.70001220703125,
+      "volume": 317000
     }
   ]
 }

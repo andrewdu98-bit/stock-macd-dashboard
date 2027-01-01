@@ -1,7 +1,7 @@
 {
   "symbol": "SMCI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:08.553Z",
+  "updatedAt": "2027-01-01T14:51:53.479Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 26.649999618530273,
       "low": 25.809999465942383,
       "close": 26.06999969482422,
-      "volume": 14995500
+      "volume": 15047000
     },
     {
       "date": "2026-12-31",
       "open": 25.790000915527344,
-      "high": 26.16990089416504,
-      "low": 25.579999923706055,
-      "close": 25.780000686645508,
-      "volume": 1452893
+      "high": 26.170000076293945,
+      "low": 25.290000915527344,
+      "close": 25.649999618530273,
+      "volume": 16877600
     }
   ]
 }

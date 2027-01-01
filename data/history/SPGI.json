@@ -1,7 +1,7 @@
 {
   "symbol": "SPGI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:09.266Z",
+  "updatedAt": "2027-01-01T14:51:54.119Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 467.67999267578125,
-      "high": 468.8299865722656,
-      "low": 467.0249938964844,
-      "close": 467.9100036621094,
-      "volume": 35291
+      "high": 469.2900085449219,
+      "low": 464.760009765625,
+      "close": 466.760009765625,
+      "volume": 1132200
     }
   ]
 }

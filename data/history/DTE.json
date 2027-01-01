@@ -1,7 +1,7 @@
 {
   "symbol": "DTE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:50.406Z",
+  "updatedAt": "2027-01-01T14:51:36.634Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 134.55999755859375,
-      "high": 135.0399932861328,
-      "low": 134.6478729248047,
-      "close": 134.98989868164062,
-      "volume": 13628
+      "high": 135.3000030517578,
+      "low": 133.5800018310547,
+      "close": 134.1999969482422,
+      "volume": 793200
     }
   ]
 }

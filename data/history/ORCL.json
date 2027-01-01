@@ -1,7 +1,7 @@
 {
   "symbol": "ORCL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:04.304Z",
+  "updatedAt": "2027-01-01T14:51:49.613Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 117.0999984741211,
       "low": 111.9800033569336,
       "close": 113.41999816894531,
-      "volume": 23641400
+      "volume": 23685700
     },
     {
       "date": "2026-12-31",
       "open": 112.87000274658203,
       "high": 113.76000213623047,
-      "low": 111.73699951171875,
-      "close": 112.0250015258789,
-      "volume": 1140649
+      "low": 109.5,
+      "close": 111.04000091552734,
+      "volume": 19478300
     }
   ]
 }

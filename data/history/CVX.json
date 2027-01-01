@@ -1,7 +1,7 @@
 {
   "symbol": "CVX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:49.123Z",
+  "updatedAt": "2027-01-01T14:51:35.370Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 215.05499267578125,
-      "high": 215.38999938964844,
-      "low": 213.35000610351562,
-      "close": 213.49000549316406,
-      "volume": 281964
+      "open": 215.05999755859375,
+      "high": 215.8699951171875,
+      "low": 213.25999450683594,
+      "close": 215.8699951171875,
+      "volume": 12624200
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "GEHC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:54.068Z",
+  "updatedAt": "2027-01-01T14:51:40.039Z",
   "start": "2022-12-15",
   "end": "2026-12-31",
   "rows": [
@@ -8112,10 +8112,10 @@
     {
       "date": "2026-12-31",
       "open": 78.8499984741211,
-      "high": 79.0999984741211,
-      "low": 78.74500274658203,
-      "close": 79.04000091552734,
-      "volume": 52170
+      "high": 79.44000244140625,
+      "low": 78.37000274658203,
+      "close": 79.06999969482422,
+      "volume": 2117900
     }
   ]
 }

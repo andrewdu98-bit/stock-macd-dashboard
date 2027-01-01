@@ -1,7 +1,7 @@
 {
   "symbol": "LDOS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:59.011Z",
+  "updatedAt": "2027-01-01T14:51:44.596Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 141.86000061035156,
-      "high": 142.59500122070312,
-      "low": 140.86000061035156,
-      "close": 140.97999572753906,
-      "volume": 25553
+      "high": 142.60000610351562,
+      "low": 138.1199951171875,
+      "close": 140.02000427246094,
+      "volume": 593700
     }
   ]
 }

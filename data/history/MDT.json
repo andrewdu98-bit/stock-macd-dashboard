@@ -1,7 +1,7 @@
 {
   "symbol": "MDT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:00.796Z",
+  "updatedAt": "2027-01-01T14:51:46.297Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 92.7300033569336,
-      "high": 92.98999786376953,
-      "low": 92.67500305175781,
-      "close": 92.9000015258789,
-      "volume": 111315
+      "high": 93.26000213623047,
+      "low": 92.19000244140625,
+      "close": 92.5999984741211,
+      "volume": 3807500
     }
   ]
 }

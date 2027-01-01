@@ -1,7 +1,7 @@
 {
   "symbol": "AES",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:41.433Z",
+  "updatedAt": "2027-01-01T14:51:28.134Z",
   "start": "2017-01-03",
   "end": "2026-12-04",
   "rows": [

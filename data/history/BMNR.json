@@ -1,7 +1,7 @@
 {
   "symbol": "BMNR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:02.391Z",
+  "updatedAt": "2027-01-01T14:51:47.713Z",
   "start": "2025-06-05",
   "end": "2026-12-31",
   "rows": [
@@ -3163,15 +3163,15 @@
       "high": 13.354999542236328,
       "low": 12.479999542236328,
       "close": 12.550000190734863,
-      "volume": 34233100
+      "volume": 34770000
     },
     {
       "date": "2026-12-31",
       "open": 13.210000038146973,
       "high": 13.520000457763672,
-      "low": 13.1899995803833,
-      "close": 13.279999732971191,
-      "volume": 6918717
+      "low": 12.399999618530273,
+      "close": 12.710000038146973,
+      "volume": 39206300
     }
   ]
 }

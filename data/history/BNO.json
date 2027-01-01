@@ -1,7 +1,7 @@
 {
   "symbol": "BNO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:45.180Z",
+  "updatedAt": "2027-01-01T14:51:31.676Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 59.84000015258789,
-      "high": 60.01919937133789,
+      "high": 60.650001525878906,
       "low": 59.81999969482422,
-      "close": 59.974998474121094,
-      "volume": 178680
+      "close": 60.59000015258789,
+      "volume": 973700
     }
   ]
 }

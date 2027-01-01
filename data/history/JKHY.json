@@ -1,7 +1,7 @@
 {
   "symbol": "JKHY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:58.064Z",
+  "updatedAt": "2027-01-01T14:51:43.625Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 154.5399932861328,
-      "high": 155.30999755859375,
-      "low": 153.6199951171875,
-      "close": 154.25,
-      "volume": 15808
+      "high": 155.39999389648438,
+      "low": 153.32000732421875,
+      "close": 154.9199981689453,
+      "volume": 600700
     }
   ]
 }

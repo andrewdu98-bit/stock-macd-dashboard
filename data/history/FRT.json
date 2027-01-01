@@ -1,7 +1,7 @@
 {
   "symbol": "FRT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:53.612Z",
+  "updatedAt": "2027-01-01T14:51:39.605Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 109.26000213623047,
-      "high": 109.31500244140625,
-      "low": 108.70700073242188,
-      "close": 109.24500274658203,
-      "volume": 10116
+      "high": 109.31999969482422,
+      "low": 107.41999816894531,
+      "close": 107.66000366210938,
+      "volume": 652400
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "CIEN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:47.061Z",
+  "updatedAt": "2027-01-01T14:51:33.367Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 259.79998779296875,
-      "high": 261.9997863769531,
-      "low": 257.2055969238281,
-      "close": 257.30999755859375,
-      "volume": 58537
+      "high": 262,
+      "low": 250.94000244140625,
+      "close": 254.39999389648438,
+      "volume": 1873600
     }
   ]
 }

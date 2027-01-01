@@ -1,7 +1,7 @@
 {
   "symbol": "BKR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:44.954Z",
+  "updatedAt": "2027-01-01T14:51:31.469Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 48.9900016784668,
-      "high": 49.05500030517578,
-      "low": 48.41999816894531,
-      "close": 48.459999084472656,
-      "volume": 131601
+      "high": 49.060001373291016,
+      "low": 47.630001068115234,
+      "close": 47.83000183105469,
+      "volume": 9221400
     }
   ]
 }

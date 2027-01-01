@@ -1,7 +1,7 @@
 {
   "symbol": "NTRS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:03.443Z",
+  "updatedAt": "2027-01-01T14:51:48.778Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 154.61000061035156,
-      "high": 155.6750030517578,
-      "low": 153.7899932861328,
-      "close": 154.125,
-      "volume": 26079
+      "high": 155.67999267578125,
+      "low": 152.47999572753906,
+      "close": 153.13999938964844,
+      "volume": 696400
     }
   ]
 }

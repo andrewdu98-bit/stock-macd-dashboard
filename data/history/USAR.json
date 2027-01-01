@@ -1,7 +1,7 @@
 {
   "symbol": "USAR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:12.699Z",
+  "updatedAt": "2027-01-01T14:51:57.330Z",
   "start": "2023-07-17",
   "end": "2026-12-31",
   "rows": [
@@ -6955,15 +6955,15 @@
       "high": 7.230000019073486,
       "low": 6.510000228881836,
       "close": 6.630000114440918,
-      "volume": 70141600
+      "volume": 70466700
     },
     {
       "date": "2026-12-31",
-      "open": 6.650000095367432,
+      "open": 6.639999866485596,
       "high": 6.860000133514404,
-      "low": 6.449999809265137,
-      "close": 6.480000019073486,
-      "volume": 11666464
+      "low": 6.179999828338623,
+      "close": 6.449999809265137,
+      "volume": 52427400
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "LVS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:00.083Z",
+  "updatedAt": "2027-01-01T14:51:45.583Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 35.68000030517578,
-      "high": 35.77000045776367,
-      "low": 35.61000061035156,
-      "close": 35.65999984741211,
-      "volume": 92668
+      "high": 35.83000183105469,
+      "low": 35.439998626708984,
+      "close": 35.720001220703125,
+      "volume": 3638000
     }
   ]
 }

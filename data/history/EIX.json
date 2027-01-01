@@ -1,7 +1,7 @@
 {
   "symbol": "EIX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:51.161Z",
+  "updatedAt": "2027-01-01T14:51:37.316Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-31",
       "open": 63.9900016784668,
-      "high": 64.15499877929688,
-      "low": 63.904998779296875,
-      "close": 64.1050033569336,
-      "volume": 78849
+      "high": 64.20999908447266,
+      "low": 63.709999084472656,
+      "close": 64,
+      "volume": 1908100
     }
   ]
 }

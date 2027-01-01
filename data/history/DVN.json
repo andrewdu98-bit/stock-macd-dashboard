@@ -1,7 +1,7 @@
 {
   "symbol": "DVN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:50.629Z",
+  "updatedAt": "2027-01-01T14:51:36.839Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 44.650001525878906,
-      "high": 44.887298583984375,
-      "low": 44.29499816894531,
-      "close": 44.429100036621094,
-      "volume": 507004
+      "high": 44.88999938964844,
+      "low": 44,
+      "close": 44.02000045776367,
+      "volume": 14893300
     }
   ]
 }

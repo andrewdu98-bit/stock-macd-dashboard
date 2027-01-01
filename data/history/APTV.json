@@ -1,7 +1,7 @@
 {
   "symbol": "APTV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:43.243Z",
+  "updatedAt": "2027-01-01T14:51:29.855Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 36.52000045776367,
-      "high": 36.5099983215332,
-      "low": 36.09709930419922,
-      "close": 36.15999984741211,
-      "volume": 41784
+      "high": 36.560001373291016,
+      "low": 35.88999938964844,
+      "close": 36.540000915527344,
+      "volume": 2460400
     }
   ]
 }

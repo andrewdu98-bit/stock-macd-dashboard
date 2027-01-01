@@ -1,7 +1,7 @@
 {
   "symbol": "INSM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:56.893Z",
+  "updatedAt": "2027-01-01T14:51:42.625Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 170.3300018310547,
-      "high": 170.35000610351562,
-      "low": 170.27000427246094,
-      "close": 170.3000030517578,
-      "volume": 106711
+      "high": 170.39999389648438,
+      "low": 170.17999267578125,
+      "close": 170.25999450683594,
+      "volume": 1668400
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "CTSH",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:48.875Z",
+  "updatedAt": "2027-01-01T14:51:35.131Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 61.060001373291016,
-      "high": 61.099998474121094,
-      "low": 60.69499969482422,
-      "close": 60.970001220703125,
-      "volume": 73506
+      "high": 61.59000015258789,
+      "low": 60.70000076293945,
+      "close": 61.560001373291016,
+      "volume": 2330100
     }
   ]
 }

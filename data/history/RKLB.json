@@ -1,7 +1,7 @@
 {
   "symbol": "RKLB",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:07.299Z",
+  "updatedAt": "2027-01-01T14:51:52.344Z",
   "start": "2020-11-24",
   "end": "2026-12-31",
   "rows": [
@@ -12251,15 +12251,15 @@
       "high": 54.7400016784668,
       "low": 51.915000915527344,
       "close": 53.459999084472656,
-      "volume": 12907700
+      "volume": 12950000
     },
     {
       "date": "2026-12-31",
       "open": 53.09000015258789,
       "high": 53.86000061035156,
-      "low": 52.28770065307617,
-      "close": 52.4900016784668,
-      "volume": 1552611
+      "low": 51.209999084472656,
+      "close": 51.95000076293945,
+      "volume": 12936200
     }
   ]
 }

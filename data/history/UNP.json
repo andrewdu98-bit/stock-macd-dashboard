@@ -1,7 +1,7 @@
 {
   "symbol": "UNP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:12.493Z",
+  "updatedAt": "2027-01-01T14:51:57.125Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-31",
       "open": 289.8900146484375,
-      "high": 290,
-      "low": 289.0899963378906,
-      "close": 289.93499755859375,
-      "volume": 39233
+      "high": 290.489990234375,
+      "low": 287.4599914550781,
+      "close": 288.7699890136719,
+      "volume": 1707900
     }
   ]
 }

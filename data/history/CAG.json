@@ -1,7 +1,7 @@
 {
   "symbol": "CAG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:45.832Z",
+  "updatedAt": "2027-01-01T14:51:32.169Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 13.300000190734863,
-      "high": 13.329999923706055,
+      "high": 13.489999771118164,
       "low": 13.239999771118164,
-      "close": 13.246000289916992,
-      "volume": 256794
+      "close": 13.449999809265137,
+      "volume": 8342300
     }
   ]
 }

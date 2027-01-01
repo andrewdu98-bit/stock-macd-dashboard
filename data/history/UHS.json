@@ -1,7 +1,7 @@
 {
   "symbol": "UHS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:12.360Z",
+  "updatedAt": "2027-01-01T14:51:56.857Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 194.02999877929688,
-      "high": 194.47000122070312,
-      "low": 193.96499633789062,
-      "close": 194.47000122070312,
-      "volume": 4227
+      "high": 194.97999572753906,
+      "low": 192.33999633789062,
+      "close": 194.9600067138672,
+      "volume": 305700
     }
   ]
 }

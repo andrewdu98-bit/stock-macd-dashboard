@@ -1,7 +1,7 @@
 {
   "symbol": "EPAM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:51.420Z",
+  "updatedAt": "2027-01-01T14:51:37.603Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 159,
-      "high": 159.0500030517578,
-      "low": 158.57000732421875,
-      "close": 158.9600067138672,
-      "volume": 7975
+      "high": 160.25,
+      "low": 158.52000427246094,
+      "close": 159.6199951171875,
+      "volume": 558000
     }
   ]
 }

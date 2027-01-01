@@ -1,7 +1,7 @@
 {
   "symbol": "CBRE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:46.191Z",
+  "updatedAt": "2027-01-01T14:51:32.602Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 135.75,
-      "high": 136.23500061035156,
+      "high": 136.35000610351562,
       "low": 134.86000061035156,
-      "close": 135.1699981689453,
-      "volume": 37586
+      "close": 135.6999969482422,
+      "volume": 1079400
     }
   ]
 }

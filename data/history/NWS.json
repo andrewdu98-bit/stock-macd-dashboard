@@ -1,7 +1,7 @@
 {
   "symbol": "NWS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:03.740Z",
+  "updatedAt": "2027-01-01T14:51:49.042Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20081,9 +20081,9 @@
       "date": "2026-12-31",
       "open": 29.920000076293945,
       "high": 29.989999771118164,
-      "low": 29.84000015258789,
-      "close": 29.899999618530273,
-      "volume": 18474
+      "low": 29.530000686645508,
+      "close": 29.610000610351562,
+      "volume": 3339500
     }
   ]
 }

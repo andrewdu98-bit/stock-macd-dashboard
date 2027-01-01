@@ -1,7 +1,7 @@
 {
   "symbol": "LPTH",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:59.753Z",
+  "updatedAt": "2027-01-01T14:51:45.326Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 6.710000038146973,
-      "high": 6.804999828338623,
-      "low": 6.619999885559082,
-      "close": 6.639999866485596,
-      "volume": 117799
+      "high": 6.809999942779541,
+      "low": 6.550000190734863,
+      "close": 6.659999847412109,
+      "volume": 1581100
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "INTU",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:57.070Z",
+  "updatedAt": "2027-01-01T14:51:42.809Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 276.1199951171875,
-      "high": 276.989990234375,
-      "low": 275.0400085449219,
-      "close": 276.07501220703125,
-      "volume": 102547
+      "high": 277,
+      "low": 270.82000732421875,
+      "close": 274.989990234375,
+      "volume": 1691400
     }
   ]
 }

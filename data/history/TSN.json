@@ -1,7 +1,7 @@
 {
   "symbol": "TSN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:11.692Z",
+  "updatedAt": "2027-01-01T14:51:56.334Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 63.9900016784668,
-      "high": 63.9900016784668,
+      "high": 64.29000091552734,
       "low": 63.72999954223633,
-      "close": 63.810001373291016,
-      "volume": 41814
+      "close": 64.19999694824219,
+      "volume": 1440600
     }
   ]
 }

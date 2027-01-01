@@ -1,7 +1,7 @@
 {
   "symbol": "JPM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:58.058Z",
+  "updatedAt": "2027-01-01T14:51:43.722Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 307.5799865722656,
       "high": 307.7699890136719,
-      "low": 306.04998779296875,
-      "close": 306.3399963378906,
-      "volume": 195002
+      "low": 303.75,
+      "close": 305.2900085449219,
+      "volume": 5365600
     }
   ]
 }

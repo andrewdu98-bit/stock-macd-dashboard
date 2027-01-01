@@ -1,7 +1,7 @@
 {
   "symbol": "PTC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:06.279Z",
+  "updatedAt": "2027-01-01T14:51:51.481Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 197.02000427246094,
-      "high": 197.13999938964844,
-      "low": 197.02000427246094,
+      "high": 197.25,
+      "low": 196.97000122070312,
       "close": 197.13999938964844,
-      "volume": 9180
+      "volume": 506700
     }
   ]
 }

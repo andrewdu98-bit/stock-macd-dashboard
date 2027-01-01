@@ -1,7 +1,7 @@
 {
   "symbol": "PNW",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:05.758Z",
+  "updatedAt": "2027-01-01T14:51:50.960Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20081,9 +20081,9 @@
       "date": "2026-12-31",
       "open": 98.81999969482422,
       "high": 99.08000183105469,
-      "low": 98.55010223388672,
-      "close": 98.95999908447266,
-      "volume": 11881
+      "low": 97.93000030517578,
+      "close": 98.25,
+      "volume": 824700
     }
   ]
 }

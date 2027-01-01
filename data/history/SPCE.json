@@ -1,7 +1,7 @@
 {
   "symbol": "SPCE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:08.967Z",
+  "updatedAt": "2027-01-01T14:51:53.882Z",
   "start": "2017-09-29",
   "end": "2026-12-31",
   "rows": [
@@ -18603,15 +18603,15 @@
       "high": 1.090000033378601,
       "low": 1.0199999809265137,
       "close": 1.0499999523162842,
-      "volume": 7713000
+      "volume": 7805200
     },
     {
       "date": "2026-12-31",
       "open": 1.1200000047683716,
       "high": 1.1799999475479126,
-      "low": 1.090000033378601,
-      "close": 1.1050000190734863,
-      "volume": 4122311
+      "low": 1.0549999475479126,
+      "close": 1.090000033378601,
+      "volume": 14960300
     }
   ]
 }

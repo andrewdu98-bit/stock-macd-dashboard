@@ -1,7 +1,7 @@
 {
   "symbol": "DOW",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:50.151Z",
+  "updatedAt": "2027-01-01T14:51:36.371Z",
   "start": "2019-03-20",
   "end": "2026-12-31",
   "rows": [
@@ -15664,10 +15664,10 @@
     {
       "date": "2026-12-31",
       "open": 26.600000381469727,
-      "high": 26.645000457763672,
-      "low": 26.459999084472656,
-      "close": 26.4950008392334,
-      "volume": 244031
+      "high": 26.82200050354004,
+      "low": 26.31999969482422,
+      "close": 26.389999389648438,
+      "volume": 5769000
     }
   ]
 }

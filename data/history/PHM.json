@@ -1,7 +1,7 @@
 {
   "symbol": "PHM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:05.297Z",
+  "updatedAt": "2027-01-01T14:51:50.531Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 109.52999877929688,
-      "high": 109.63999938964844,
-      "low": 108.94999694824219,
-      "close": 109.16500091552734,
-      "volume": 52815
+      "high": 109.79000091552734,
+      "low": 108.37000274658203,
+      "close": 108.45999908447266,
+      "volume": 1214800
     }
   ]
 }

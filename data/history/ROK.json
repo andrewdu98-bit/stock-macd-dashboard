@@ -1,7 +1,7 @@
 {
   "symbol": "ROK",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:07.540Z",
+  "updatedAt": "2027-01-01T14:51:52.583Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 396.2900085449219,
-      "high": 397.4591064453125,
-      "low": 393.7300109863281,
-      "close": 398.62799072265625,
-      "volume": 6304
+      "high": 398.6300048828125,
+      "low": 388.760009765625,
+      "close": 390.7200012207031,
+      "volume": 414700
     }
   ]
 }

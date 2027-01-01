@@ -1,7 +1,7 @@
 {
   "symbol": "FFIV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:52.905Z",
+  "updatedAt": "2027-01-01T14:51:38.977Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 465.8699951171875,
-      "high": 469.9200134277344,
-      "low": 461.1000061035156,
-      "close": 468.1050109863281,
-      "volume": 38111
+      "high": 474.3299865722656,
+      "low": 461,
+      "close": 466.2799987792969,
+      "volume": 866000
     }
   ]
 }

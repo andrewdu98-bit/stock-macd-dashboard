@@ -1,7 +1,7 @@
 {
   "symbol": "POET",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:05.822Z",
+  "updatedAt": "2027-01-01T14:51:51.037Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 3.740000009536743,
       "low": 3.5,
       "close": 3.5999999046325684,
-      "volume": 10616700
+      "volume": 10627700
     },
     {
       "date": "2026-12-31",
       "open": 3.559999942779541,
       "high": 3.640000104904175,
-      "low": 3.549999952316284,
-      "close": 3.5799999237060547,
-      "volume": 618712
+      "low": 3.5,
+      "close": 3.559999942779541,
+      "volume": 7623500
     }
   ]
 }

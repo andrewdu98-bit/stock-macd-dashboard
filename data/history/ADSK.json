@@ -1,7 +1,7 @@
 {
   "symbol": "ADSK",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:41.402Z",
+  "updatedAt": "2027-01-01T14:51:28.103Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 216.3300018310547,
-      "high": 217.1649932861328,
-      "low": 215.00999450683594,
-      "close": 215.55999755859375,
-      "volume": 36696
+      "high": 218.91000366210938,
+      "low": 214.5399932861328,
+      "close": 218.4499969482422,
+      "volume": 1263000
     }
   ]
 }

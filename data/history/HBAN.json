@@ -1,7 +1,7 @@
 {
   "symbol": "HBAN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:55.405Z",
+  "updatedAt": "2027-01-01T14:51:41.203Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 13.220000267028809,
-      "high": 13.244999885559082,
-      "low": 13.161399841308594,
-      "close": 13.1850004196167,
-      "volume": 644158
+      "high": 13.25,
+      "low": 13.09000015258789,
+      "close": 13.220000267028809,
+      "volume": 14353100
     }
   ]
 }

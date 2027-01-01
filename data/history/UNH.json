@@ -1,7 +1,7 @@
 {
   "symbol": "UNH",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:12.376Z",
+  "updatedAt": "2027-01-01T14:51:57.037Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 348.5,
       "high": 351,
-      "low": 348.3800048828125,
-      "close": 350.260009765625,
-      "volume": 225281
+      "low": 348.04998779296875,
+      "close": 350.1000061035156,
+      "volume": 3552300
     }
   ]
 }

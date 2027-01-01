@@ -1,7 +1,7 @@
 {
   "symbol": "HSIC",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:56.100Z",
+  "updatedAt": "2027-01-01T14:51:41.806Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20081,9 +20081,9 @@
       "date": "2026-12-31",
       "open": 84.4000015258789,
       "high": 84.55999755859375,
-      "low": 83.83499908447266,
-      "close": 84.04000091552734,
-      "volume": 14044
+      "low": 83.20999908447266,
+      "close": 83.75,
+      "volume": 499400
     }
   ]
 }

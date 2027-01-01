@@ -1,7 +1,7 @@
 {
   "symbol": "PRU",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:06.065Z",
+  "updatedAt": "2027-01-01T14:51:51.270Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 110.94000244140625,
-      "high": 110.76000213623047,
-      "low": 110.30000305175781,
-      "close": 110.37000274658203,
-      "volume": 31740
+      "high": 110.98999786376953,
+      "low": 110.06999969482422,
+      "close": 110.31999969482422,
+      "volume": 999700
     }
   ]
 }

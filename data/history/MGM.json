@@ -1,7 +1,7 @@
 {
   "symbol": "MGM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:01.036Z",
+  "updatedAt": "2027-01-01T14:51:46.522Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 32,
-      "high": 32.07500076293945,
-      "low": 31.809999465942383,
-      "close": 31.860000610351562,
-      "volume": 192365
+      "high": 32.15999984741211,
+      "low": 31.639999389648438,
+      "close": 31.790000915527344,
+      "volume": 2500900
     }
   ]
 }

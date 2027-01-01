@@ -1,7 +1,7 @@
 {
   "symbol": "TPR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:10.987Z",
+  "updatedAt": "2027-01-01T14:51:55.671Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 132.5,
-      "high": 133.15499877929688,
-      "low": 130.6699981689453,
-      "close": 130.6699981689453,
-      "volume": 66689
+      "high": 133.16000366210938,
+      "low": 130.5399932861328,
+      "close": 132.14999389648438,
+      "volume": 2091000
     }
   ]
 }

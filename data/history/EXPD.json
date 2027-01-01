@@ -1,7 +1,7 @@
 {
   "symbol": "EXPD",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:52.327Z",
+  "updatedAt": "2027-01-01T14:51:38.332Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 203.66000366210938,
-      "high": 204.0399932861328,
-      "low": 202.73500061035156,
-      "close": 203.3800048828125,
-      "volume": 6253
+      "high": 204.7899932861328,
+      "low": 202.74000549316406,
+      "close": 203.52999877929688,
+      "volume": 381000
     }
   ]
 }

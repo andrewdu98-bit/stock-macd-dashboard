@@ -1,7 +1,7 @@
 {
   "symbol": "CAT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:46.103Z",
+  "updatedAt": "2027-01-01T14:51:32.433Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 573.5,
-      "high": 575.8165893554688,
-      "low": 569.030029296875,
-      "close": 569.9998779296875,
-      "volume": 96593
+      "high": 575.8200073242188,
+      "low": 564.6500244140625,
+      "close": 567.739990234375,
+      "volume": 1626300
     }
   ]
 }

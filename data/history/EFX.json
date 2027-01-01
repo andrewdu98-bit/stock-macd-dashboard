@@ -1,7 +1,7 @@
 {
   "symbol": "EFX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:50.919Z",
+  "updatedAt": "2027-01-01T14:51:37.146Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 169.19000244140625,
-      "high": 169.5,
-      "low": 168.27850341796875,
-      "close": 169.78500366210938,
-      "volume": 9962
+      "high": 170.39999389648438,
+      "low": 168.27999877929688,
+      "close": 169.60000610351562,
+      "volume": 692200
     }
   ]
 }

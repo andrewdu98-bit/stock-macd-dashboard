@@ -1,7 +1,7 @@
 {
   "symbol": "ETN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:51.878Z",
+  "updatedAt": "2027-01-01T14:51:38.066Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20089,9 +20089,9 @@
       "date": "2026-12-31",
       "open": 329.8900146484375,
       "high": 330.5,
-      "low": 325.5987854003906,
-      "close": 326.2296142578125,
-      "volume": 79239
+      "low": 322.4599914550781,
+      "close": 324.489990234375,
+      "volume": 1469900
     }
   ]
 }

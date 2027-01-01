@@ -1,7 +1,7 @@
 {
   "symbol": "LRCX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:59.859Z",
+  "updatedAt": "2027-01-01T14:51:45.361Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 174.80499267578125,
+      "open": 174.8800048828125,
       "high": 176.39999389648438,
-      "low": 173.39999389648438,
-      "close": 174.1999969482422,
-      "volume": 366387
+      "low": 170.61000061035156,
+      "close": 172.2899932861328,
+      "volume": 8594600
     }
   ]
 }

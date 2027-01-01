@@ -1,7 +1,7 @@
 {
   "symbol": "IBM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:56.620Z",
+  "updatedAt": "2027-01-01T14:51:42.353Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 284.67999267578125,
-      "high": 285.1000061035156,
-      "low": 282.25,
-      "close": 283.1300048828125,
-      "volume": 152094
+      "high": 285.25,
+      "low": 277.5400085449219,
+      "close": 279.2200012207031,
+      "volume": 3310200
     }
   ]
 }

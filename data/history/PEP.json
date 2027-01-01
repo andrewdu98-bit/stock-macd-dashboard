@@ -1,7 +1,7 @@
 {
   "symbol": "PEP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:04.942Z",
+  "updatedAt": "2027-01-01T14:51:50.176Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 138.72500610351562,
-      "high": 138.94000244140625,
-      "low": 138.5200958251953,
-      "close": 138.7899932861328,
-      "volume": 145032
+      "open": 138.72999572753906,
+      "high": 139.5500030517578,
+      "low": 138.49000549316406,
+      "close": 139.25999450683594,
+      "volume": 4388900
     }
   ]
 }

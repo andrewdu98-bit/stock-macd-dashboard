@@ -1,7 +1,7 @@
 {
   "symbol": "SJM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:08.462Z",
+  "updatedAt": "2027-01-01T14:51:53.409Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 128.0800018310547,
-      "high": 128.42999267578125,
+      "high": 128.69000244140625,
       "low": 127.41999816894531,
-      "close": 127.8499984741211,
-      "volume": 24731
+      "close": 128.47000122070312,
+      "volume": 859900
     }
   ]
 }

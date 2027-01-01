@@ -1,7 +1,7 @@
 {
   "symbol": "MNST",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:01.256Z",
+  "updatedAt": "2027-01-01T14:51:46.745Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20095,11 +20095,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 43.93000030517578,
-      "high": 44,
-      "low": 43.810001373291016,
-      "close": 43.90999984741211,
-      "volume": 148448
+      "open": 44.06999969482422,
+      "high": 44.06999969482422,
+      "low": 43.65999984741211,
+      "close": 43.849998474121094,
+      "volume": 5286200
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "MCHP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:00.535Z",
+  "updatedAt": "2027-01-01T14:51:46.067Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 65.33000183105469,
-      "high": 66.00499725341797,
-      "low": 65.05999755859375,
-      "close": 65.33000183105469,
-      "volume": 222379
+      "high": 66.02999877929688,
+      "low": 64.30999755859375,
+      "close": 65.04000091552734,
+      "volume": 6928900
     }
   ]
 }

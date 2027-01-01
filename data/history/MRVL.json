@@ -1,7 +1,7 @@
 {
   "symbol": "MRVL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:01.753Z",
+  "updatedAt": "2027-01-01T14:51:47.239Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 161.47999572753906,
       "low": 156.3699951171875,
       "close": 157.9600067138672,
-      "volume": 13829900
+      "volume": 13854700
     },
     {
       "date": "2026-12-31",
-      "open": 157.0500030517578,
-      "high": 158.4499053955078,
-      "low": 155.5,
-      "close": 156.13999938964844,
-      "volume": 797731
+      "open": 156.99000549316406,
+      "high": 158.4499969482422,
+      "low": 153.6199951171875,
+      "close": 155.5399932861328,
+      "volume": 12194600
     }
   ]
 }

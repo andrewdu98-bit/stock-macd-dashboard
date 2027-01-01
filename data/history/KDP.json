@@ -1,7 +1,7 @@
 {
   "symbol": "KDP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:58.125Z",
+  "updatedAt": "2027-01-01T14:51:43.728Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 33.09000015258789,
-      "high": 33.09000015258789,
-      "low": 32.94350051879883,
-      "close": 33.00400161743164,
-      "volume": 357244
+      "high": 33.13999938964844,
+      "low": 32.810001373291016,
+      "close": 33.0099983215332,
+      "volume": 6456000
     }
   ]
 }

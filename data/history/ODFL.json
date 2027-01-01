@@ -1,7 +1,7 @@
 {
   "symbol": "ODFL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:03.964Z",
+  "updatedAt": "2027-01-01T14:51:49.255Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 169.5399932861328,
-      "high": 170.58999633789062,
-      "low": 169.5,
-      "close": 170.32000732421875,
-      "volume": 24195
+      "high": 171.1699981689453,
+      "low": 168.3000030517578,
+      "close": 168.60000610351562,
+      "volume": 1126100
     }
   ]
 }

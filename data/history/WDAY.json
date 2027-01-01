@@ -1,7 +1,7 @@
 {
   "symbol": "WDAY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:14.071Z",
+  "updatedAt": "2027-01-01T14:51:58.429Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 168.30999755859375,
-      "high": 168.44000244140625,
-      "low": 167,
-      "close": 167.91000366210938,
-      "volume": 29704
+      "high": 168.52000427246094,
+      "low": 165.22999572753906,
+      "close": 167.44000244140625,
+      "volume": 1029700
     }
   ]
 }

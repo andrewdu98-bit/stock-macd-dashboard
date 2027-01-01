@@ -1,7 +1,7 @@
 {
   "symbol": "MSFT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:01.974Z",
+  "updatedAt": "2027-01-01T14:51:47.445Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 467.2200012207031,
       "low": 457.7699890136719,
       "close": 462.1700134277344,
-      "volume": 15191500
+      "volume": 15204900
     },
     {
       "date": "2026-12-31",
       "open": 461.3900146484375,
       "high": 462.6000061035156,
-      "low": 458.4599914550781,
-      "close": 459.5199890136719,
-      "volume": 692148
+      "low": 452.9700012207031,
+      "close": 457.30999755859375,
+      "volume": 14573500
     }
   ]
 }

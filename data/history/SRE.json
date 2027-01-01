@@ -1,7 +1,7 @@
 {
   "symbol": "SRE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:09.502Z",
+  "updatedAt": "2027-01-01T14:51:54.139Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 77.66000366210938,
-      "high": 77.79000091552734,
-      "low": 77.51499938964844,
-      "close": 77.73999786376953,
-      "volume": 87777
+      "high": 77.81999969482422,
+      "low": 76.25,
+      "close": 76.54000091552734,
+      "volume": 3330200
     }
   ]
 }

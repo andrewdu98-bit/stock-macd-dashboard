@@ -1,7 +1,7 @@
 {
   "symbol": "KMI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:58.630Z",
+  "updatedAt": "2027-01-01T14:51:44.222Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 34.29999923706055,
-      "high": 34.16999816894531,
-      "low": 33.9119987487793,
-      "close": 34.02000045776367,
-      "volume": 315303
+      "high": 34.29999923706055,
+      "low": 33.310001373291016,
+      "close": 33.369998931884766,
+      "volume": 19563500
     }
   ]
 }

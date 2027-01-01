@@ -1,7 +1,7 @@
 {
   "symbol": "FER",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:52.819Z",
+  "updatedAt": "2027-01-01T14:51:38.954Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 61.47999954223633,
-      "high": 61.529998779296875,
-      "low": 60.959999084472656,
-      "close": 61.06999969482422,
-      "volume": 54792
+      "high": 61.53499984741211,
+      "low": 60.22949981689453,
+      "close": 60.38999938964844,
+      "volume": 1215900
     }
   ]
 }

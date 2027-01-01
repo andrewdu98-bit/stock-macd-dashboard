@@ -1,7 +1,7 @@
 {
   "symbol": "WAT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:13.817Z",
+  "updatedAt": "2027-01-01T14:51:58.358Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20082,8 +20082,8 @@
       "open": 479.07000732421875,
       "high": 480.55999755859375,
       "low": 472.010009765625,
-      "close": 478.2699890136719,
-      "volume": 6928
+      "close": 477.260009765625,
+      "volume": 382700
     }
   ]
 }

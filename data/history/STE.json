@@ -1,7 +1,7 @@
 {
   "symbol": "STE",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:09.521Z",
+  "updatedAt": "2027-01-01T14:51:54.280Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 246.50999450683594,
-      "high": 247.11000061035156,
-      "low": 245.38999938964844,
-      "close": 246.48500061035156,
-      "volume": 8150
+      "high": 247.4600067138672,
+      "low": 244.69000244140625,
+      "close": 245.58999633789062,
+      "volume": 300200
     }
   ]
 }

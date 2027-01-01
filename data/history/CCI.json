@@ -1,7 +1,7 @@
 {
   "symbol": "CCI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:46.339Z",
+  "updatedAt": "2027-01-01T14:51:32.804Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 88.5199966430664,
-      "high": 89,
-      "low": 88.07050323486328,
-      "close": 88.92500305175781,
-      "volume": 83281
+      "high": 89.20999908447266,
+      "low": 88.06999969482422,
+      "close": 88.8499984741211,
+      "volume": 1880300
     }
   ]
 }

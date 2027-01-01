@@ -1,7 +1,7 @@
 {
   "symbol": "PSA",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:06.165Z",
+  "updatedAt": "2027-01-01T14:51:51.331Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 320.4700012207031,
-      "high": 321.07501220703125,
-      "low": 318.6700134277344,
-      "close": 320.4949951171875,
-      "volume": 12897
+      "high": 321.0799865722656,
+      "low": 315.8800048828125,
+      "close": 316.55999755859375,
+      "volume": 530300
     }
   ]
 }

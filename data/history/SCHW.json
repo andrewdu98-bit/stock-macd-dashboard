@@ -1,7 +1,7 @@
 {
   "symbol": "SCHW",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:08.219Z",
+  "updatedAt": "2027-01-01T14:51:53.199Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-31",
       "open": 93.41000366210938,
-      "high": 93.5552978515625,
-      "low": 92.94999694824219,
-      "close": 93.08000183105469,
-      "volume": 172166
+      "high": 93.55999755859375,
+      "low": 92.19000244140625,
+      "close": 92.25,
+      "volume": 4729500
     }
   ]
 }

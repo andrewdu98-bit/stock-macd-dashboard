@@ -1,7 +1,7 @@
 {
   "symbol": "ORLY",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:04.410Z",
+  "updatedAt": "2027-01-01T14:51:49.657Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20095,11 +20095,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 89.6500015258789,
-      "high": 89.66999816894531,
-      "low": 88.55000305175781,
-      "close": 88.70999908447266,
-      "volume": 128177
+      "open": 89.37999725341797,
+      "high": 89.68000030517578,
+      "low": 88.08000183105469,
+      "close": 88.66999816894531,
+      "volume": 3465300
     }
   ]
 }

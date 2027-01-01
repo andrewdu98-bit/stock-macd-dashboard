@@ -1,7 +1,7 @@
 {
   "symbol": "GWW",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:55.195Z",
+  "updatedAt": "2027-01-01T14:51:41.038Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 1414.280029296875,
-      "high": 1430.64892578125,
-      "low": 1406.7900390625,
-      "close": 1414.1600341796875,
-      "volume": 4397
+      "high": 1430.6500244140625,
+      "low": 1390.27001953125,
+      "close": 1394.469970703125,
+      "volume": 186800
     }
   ]
 }

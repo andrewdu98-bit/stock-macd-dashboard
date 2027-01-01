@@ -1,7 +1,7 @@
 {
   "symbol": "SOXX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:15.721Z",
+  "updatedAt": "2027-01-01T14:52:00.212Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 141.27000427246094,
       "low": 136.72999572753906,
       "close": 137.82000732421875,
-      "volume": 17101300
+      "volume": 17140900
     },
     {
       "date": "2026-12-31",
-      "open": 136.9149932861328,
+      "open": 136.92999267578125,
       "high": 137.82000732421875,
-      "low": 135.9427947998047,
-      "close": 136.3300018310547,
-      "volume": 2648644
+      "low": 134.35000610351562,
+      "close": 135.6699981689453,
+      "volume": 19470800
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "AMZN",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:42.607Z",
+  "updatedAt": "2027-01-01T14:51:29.263Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20099,15 +20099,15 @@
       "high": 275.42999267578125,
       "low": 269.94000244140625,
       "close": 271.8399963378906,
-      "volume": 25236700
+      "volume": 25279100
     },
     {
       "date": "2026-12-31",
-      "open": 271.6549987792969,
+      "open": 271.6600036621094,
       "high": 271.9700012207031,
-      "low": 268.6499938964844,
-      "close": 269.260009765625,
-      "volume": 1870182
+      "low": 267.4700012207031,
+      "close": 270.0199890136719,
+      "volume": 24761700
     }
   ]
 }

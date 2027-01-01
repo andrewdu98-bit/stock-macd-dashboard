@@ -1,7 +1,7 @@
 {
   "symbol": "RCL",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:06.776Z",
+  "updatedAt": "2027-01-01T14:51:51.920Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 301.55999755859375,
-      "high": 302.2650146484375,
-      "low": 298.6099853515625,
-      "close": 300,
-      "volume": 52184
+      "high": 302.2699890136719,
+      "low": 294,
+      "close": 297.05999755859375,
+      "volume": 1187400
     }
   ]
 }

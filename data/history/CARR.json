@@ -1,7 +1,7 @@
 {
   "symbol": "CARR",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:45.851Z",
+  "updatedAt": "2027-01-01T14:51:32.378Z",
   "start": "2020-03-19",
   "end": "2026-12-31",
   "rows": [
@@ -13648,10 +13648,10 @@
     {
       "date": "2026-12-31",
       "open": 48.79999923706055,
-      "high": 48.90999984741211,
-      "low": 47.93000030517578,
-      "close": 47.95000076293945,
-      "volume": 571352
+      "high": 48.91999816894531,
+      "low": 46.900001525878906,
+      "close": 47.40999984741211,
+      "volume": 9821600
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "RGTI",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:07.060Z",
+  "updatedAt": "2027-01-01T14:51:52.228Z",
   "start": "2021-04-22",
   "end": "2026-12-31",
   "rows": [
@@ -11443,15 +11443,15 @@
       "high": 10.84000015258789,
       "low": 10.229999542236328,
       "close": 10.470000267028809,
-      "volume": 21762400
+      "volume": 21820700
     },
     {
       "date": "2026-12-31",
-      "open": 10.274999618530273,
+      "open": 10.295000076293945,
       "high": 10.539999961853027,
-      "low": 10.119999885559082,
-      "close": 10.145000457763672,
-      "volume": 1893864
+      "low": 9.760000228881836,
+      "close": 9.899999618530273,
+      "volume": 17112300
     }
   ]
 }

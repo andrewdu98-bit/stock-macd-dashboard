@@ -1,7 +1,7 @@
 {
   "symbol": "AMAT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:42.227Z",
+  "updatedAt": "2027-01-01T14:51:28.846Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 289.55499267578125,
-      "high": 292.5599060058594,
-      "low": 287.3500061035156,
-      "close": 288.17498779296875,
-      "volume": 262548
+      "open": 290.3500061035156,
+      "high": 292.55999755859375,
+      "low": 283.3999938964844,
+      "close": 286.239990234375,
+      "volume": 5413700
     }
   ]
 }

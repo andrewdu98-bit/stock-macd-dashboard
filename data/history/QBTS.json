@@ -1,7 +1,7 @@
 {
   "symbol": "QBTS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:06.518Z",
+  "updatedAt": "2027-01-01T14:51:51.683Z",
   "start": "2020-12-11",
   "end": "2026-12-31",
   "rows": [
@@ -12155,15 +12155,15 @@
       "high": 9.1899995803833,
       "low": 8.65999984741211,
       "close": 8.8100004196167,
-      "volume": 18182100
+      "volume": 18243900
     },
     {
       "date": "2026-12-31",
-      "open": 8.643500328063965,
-      "high": 8.849900245666504,
-      "low": 8.5600004196167,
-      "close": 8.595000267028809,
-      "volume": 1757447
+      "open": 8.670000076293945,
+      "high": 8.850000381469727,
+      "low": 8.34000015258789,
+      "close": 8.449999809265137,
+      "volume": 16674300
     }
   ]
 }

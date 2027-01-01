@@ -1,7 +1,7 @@
 {
   "symbol": "LULU",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:59.971Z",
+  "updatedAt": "2027-01-01T14:51:45.435Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 96.95999908447266,
-      "high": 97.9800033569336,
+      "open": 96.94999694824219,
+      "high": 98.75,
       "low": 96.54000091552734,
-      "close": 97.8550033569336,
-      "volume": 139248
+      "close": 98.66000366210938,
+      "volume": 2571900
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "CSGP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:48.646Z",
+  "updatedAt": "2027-01-01T14:51:34.922Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 30.709999084472656,
-      "high": 30.780000686645508,
+      "high": 31.040000915527344,
       "low": 30.290000915527344,
-      "close": 30.520000457763672,
-      "volume": 69907
+      "close": 30.90999984741211,
+      "volume": 2446500
     }
   ]
 }

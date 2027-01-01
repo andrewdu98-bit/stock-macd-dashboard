@@ -1,7 +1,7 @@
 {
   "symbol": "EVRG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:52.128Z",
+  "updatedAt": "2027-01-01T14:51:38.092Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 82.9800033569336,
       "high": 83.41999816894531,
-      "low": 82.94000244140625,
-      "close": 83.3499984741211,
-      "volume": 37791
+      "low": 82.4000015258789,
+      "close": 82.56999969482422,
+      "volume": 1307700
     }
   ]
 }

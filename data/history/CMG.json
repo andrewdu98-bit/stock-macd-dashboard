@@ -1,7 +1,7 @@
 {
   "symbol": "CMG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:47.379Z",
+  "updatedAt": "2027-01-01T14:51:33.697Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 37.04999923706055,
-      "high": 36.95000076293945,
+      "high": 37.04999923706055,
       "low": 36.369998931884766,
-      "close": 36.459999084472656,
-      "volume": 347761
+      "close": 36.70000076293945,
+      "volume": 6799500
     }
   ]
 }

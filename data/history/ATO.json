@@ -1,7 +1,7 @@
 {
   "symbol": "ATO",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:43.658Z",
+  "updatedAt": "2027-01-01T14:51:30.149Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20081,9 +20081,9 @@
       "date": "2026-12-31",
       "open": 164.1300048828125,
       "high": 164.91000366210938,
-      "low": 163.9250030517578,
-      "close": 164.1750030517578,
-      "volume": 13949
+      "low": 163.07000732421875,
+      "close": 163.60000610351562,
+      "volume": 545000
     }
   ]
 }

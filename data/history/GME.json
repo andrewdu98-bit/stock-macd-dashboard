@@ -1,7 +1,7 @@
 {
   "symbol": "GME",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:54.311Z",
+  "updatedAt": "2027-01-01T14:51:40.167Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 20.885000228881836,
-      "high": 21,
-      "low": 20.850000381469727,
-      "close": 20.895000457763672,
-      "volume": 120458
+      "open": 20.889999389648438,
+      "high": 21.040000915527344,
+      "low": 20.799999237060547,
+      "close": 20.8799991607666,
+      "volume": 3244900
     }
   ]
 }

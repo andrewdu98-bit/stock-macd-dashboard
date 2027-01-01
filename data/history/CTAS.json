@@ -1,7 +1,7 @@
 {
   "symbol": "CTAS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:48.785Z",
+  "updatedAt": "2027-01-01T14:51:35.021Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20103,11 +20103,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 228.9499969482422,
-      "high": 228.9499969482422,
-      "low": 227.49710083007812,
-      "close": 227.97999572753906,
-      "volume": 24887
+      "open": 227.6999969482422,
+      "high": 229.00999450683594,
+      "low": 224.83999633789062,
+      "close": 225.64999389648438,
+      "volume": 1085600
     }
   ]
 }

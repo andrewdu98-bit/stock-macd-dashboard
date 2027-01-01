@@ -1,7 +1,7 @@
 {
   "symbol": "ROP",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:07.593Z",
+  "updatedAt": "2027-01-01T14:51:52.720Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 455.8599853515625,
-      "high": 455.9150085449219,
-      "low": 453.1400146484375,
-      "close": 453.9599914550781,
-      "volume": 10082
+      "high": 457.54998779296875,
+      "low": 448.55999755859375,
+      "close": 452.3599853515625,
+      "volume": 551900
     }
   ]
 }

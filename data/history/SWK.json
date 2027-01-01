@@ -1,7 +1,7 @@
 {
   "symbol": "SWK",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:09.931Z",
+  "updatedAt": "2027-01-01T14:51:54.592Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 98.12000274658203,
-      "high": 98.68499755859375,
-      "low": 97.20500183105469,
-      "close": 98.12999725341797,
-      "volume": 84754
+      "high": 98.69000244140625,
+      "low": 95.75,
+      "close": 96.9000015258789,
+      "volume": 1681300
     }
   ]
 }

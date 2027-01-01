@@ -1,7 +1,7 @@
 {
   "symbol": "NEM",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:02.716Z",
+  "updatedAt": "2027-01-01T14:51:48.116Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 107.05999755859375,
-      "high": 107.71600341796875,
-      "low": 106.60209655761719,
-      "close": 107.15499877929688,
-      "volume": 195769
+      "high": 107.73999786376953,
+      "low": 105.80000305175781,
+      "close": 105.94999694824219,
+      "volume": 3451300
     }
   ]
 }

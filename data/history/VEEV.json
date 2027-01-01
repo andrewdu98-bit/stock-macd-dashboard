@@ -1,7 +1,7 @@
 {
   "symbol": "VEEV",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:12.939Z",
+  "updatedAt": "2027-01-01T14:51:57.535Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20096,10 +20096,10 @@
     {
       "date": "2026-12-31",
       "open": 276.7900085449219,
-      "high": 277.4599914550781,
-      "low": 274.9064025878906,
-      "close": 277.1199951171875,
-      "volume": 16316
+      "high": 277.8299865722656,
+      "low": 274.6400146484375,
+      "close": 277.5899963378906,
+      "volume": 538300
     }
   ]
 }

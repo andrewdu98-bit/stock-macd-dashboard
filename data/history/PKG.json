@@ -1,7 +1,7 @@
 {
   "symbol": "PKG",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:05.373Z",
+  "updatedAt": "2027-01-01T14:51:50.589Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20105,9 +20105,9 @@
       "date": "2026-12-31",
       "open": 228.42999267578125,
       "high": 229.16000366210938,
-      "low": 224.31190490722656,
-      "close": 228.25,
-      "volume": 28503
+      "low": 224.30999755859375,
+      "close": 225.00999450683594,
+      "volume": 499300
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "VRSK",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:13.292Z",
+  "updatedAt": "2027-01-01T14:51:57.786Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20080,10 +20080,10 @@
     {
       "date": "2026-12-31",
       "open": 212.9499969482422,
-      "high": 214.22999572753906,
-      "low": 212.5,
-      "close": 213.72500610351562,
-      "volume": 14037
+      "high": 214.57000732421875,
+      "low": 212.47000122070312,
+      "close": 213.49000549316406,
+      "volume": 404100
     }
   ]
 }

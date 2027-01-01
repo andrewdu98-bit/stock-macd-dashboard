@@ -1,7 +1,7 @@
 {
   "symbol": "IBIT",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:46:56.457Z",
+  "updatedAt": "2027-01-01T14:51:42.190Z",
   "start": "2024-01-11",
   "end": "2026-12-31",
   "rows": [
@@ -5963,15 +5963,15 @@
       "high": 27.834999084472656,
       "low": 27.225000381469727,
       "close": 27.299999237060547,
-      "volume": 42370500
+      "volume": 45107800
     },
     {
       "date": "2026-12-31",
-      "open": 28.709299087524414,
+      "open": 28.701000213623047,
       "high": 28.975000381469727,
-      "low": 28.68000030517578,
-      "close": 28.854999542236328,
-      "volume": 13017551
+      "low": 27.6200008392334,
+      "close": 27.860000610351562,
+      "volume": 60076000
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "symbol": "SNPS",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:08.756Z",
+  "updatedAt": "2027-01-01T14:51:53.678Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20104,10 +20104,10 @@
     {
       "date": "2026-12-31",
       "open": 410,
-      "high": 412.635009765625,
-      "low": 406.42010498046875,
-      "close": 408.4049987792969,
-      "volume": 52878
+      "high": 412.6400146484375,
+      "low": 403.5400085449219,
+      "close": 405.2699890136719,
+      "volume": 1455300
     }
   ]
 }

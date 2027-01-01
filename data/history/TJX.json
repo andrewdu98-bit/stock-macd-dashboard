@@ -1,7 +1,7 @@
 {
   "symbol": "TJX",
   "source": "Yahoo Finance chart API, daily OHLCV, split/dividend adjusted by Yahoo chart endpoint",
-  "updatedAt": "2026-12-31T14:47:10.750Z",
+  "updatedAt": "2027-01-01T14:51:55.444Z",
   "start": "2017-01-03",
   "end": "2026-12-31",
   "rows": [
@@ -20088,10 +20088,10 @@
     {
       "date": "2026-12-31",
       "open": 139.49000549316406,
-      "high": 139.56149291992188,
-      "low": 138.60000610351562,
-      "close": 138.92999267578125,
-      "volume": 172502
+      "high": 139.55999755859375,
+      "low": 137.85000610351562,
+      "close": 138.4199981689453,
+      "volume": 3115400
     }
   ]
 }
